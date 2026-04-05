@@ -1,0 +1,3001 @@
+text,label
+"I purchased some item, help canceling one of the orders",TASK
+"I would like to see the termination penalties, help me",OTHER
+Yeah absolutely.,APPROVAL
+Let's move the deadline to Friday.,DELAY
+I can't get to this right now.,DELAY
+"Okay, I can do that.",APPROVAL
+i want assistance to cancel purchase {{Order Number}},TASK
+"Yep, consider it submitted.",APPROVAL
+"I purchased some items, help me cancel order {{Order Number}}",TASK
+i need help cancelling purchase {{Order Number}},TASK
+I want assistance cancelling order {{Order Number}},TASK
+Consider it done.,APPROVAL
+Yeah absolutely.,APPROVAL
+I need more time for this. How about next week?,DELAY
+Yeah absolutely.,APPROVAL
+Could we delay this?,DELAY
+I can't get to this right now.,DELAY
+I cannot afford order {{Order Number}},TASK
+I want to cancel order {{Order Number}},TASK
+"Okay, I can do that.",APPROVAL
+wanna see the early termination charge,OTHER
+"Alright, that works.",APPROVAL
+"Alright, that works.",APPROVAL
+Could we delay this?,DELAY
+i need help with canceling purchase {{Order Number}},TASK
+"I bought some items, I need help to cancel purchase {{Order Number}}",TASK
+I have a problem with canceling purchase {{Order Number}},TASK
+I don't know what I have to do to see the cancellation fees,OTHER
+see the early exit penalties,OTHER
+"Yep, consider it submitted.",APPROVAL
+I can't get to this right now.,DELAY
+"Got it, I'm on it.",APPROVAL
+want assistance cancelling purchase {{Order Number}},TASK
+I can't afford purchase {{Order Number}},TASK
+"Yep, consider it submitted.",APPROVAL
+how can i check the withdrawal penalty,OTHER
+I'll do that immediately.,APPROVAL
+Let's move the deadline to Friday.,DELAY
+I'm going to need to postpone this.,DELAY
+No problem at all.,APPROVAL
+I'll take care of it.,APPROVAL
+how to see the early exit charge?,OTHER
+Consider it done.,APPROVAL
+Can we reschedule the timeline?,DELAY
+Could we delay this?,DELAY
+Could we delay this?,DELAY
+is it possible to cxancel order {{Order Number}},TASK
+are there early termination fees?,OTHER
+help  with cancelling order {{Order Number}},TASK
+Could we delay this?,DELAY
+"I bought something, help me cancel purchasae {{Order Number}}",TASK
+want assistance cancelling order {{Order Number}},TASK
+I'm going to need to postpone this.,DELAY
+Can we reschedule the timeline?,DELAY
+I need assistance seeing the damn early exit charges,OTHER
+Can we reschedule the timeline?,DELAY
+I have problems with canceling purchase {{Order Number}},TASK
+Yeah absolutely.,APPROVAL
+I don't know how I could see the cancellation fees,OTHER
+"Okay, I can do that.",APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+"I bought some item, cancel order {{Order Number}}",TASK
+i need help seeing the withdrawal charge,OTHER
+could you help me canceling purchase {{Order Number}}?,TASK
+"I bought some item, cancel purchase {{Order Number}}",TASK
+I no longer want order {{Order Number}},TASK
+I don't know how I can cancel purchase {{Order Number}},TASK
+can you help me seeing the cancellation charges?,OTHER
+I need help cancelling purchase {{Order Number}},TASK
+i need help cancelling purchase {{Order Number}},TASK
+I need help cancelling purchase {{Order Number}},TASK
+"I have to see the early exit penalty, I need help",OTHER
+Could we delay this?,DELAY
+I'll do that immediately.,APPROVAL
+I will get that handled right away.,APPROVAL
+Could we delay this?,DELAY
+assistance with canceling oreder {{Order Number}},TASK
+Let's delay this until tomorrow.,DELAY
+Let's delay this until tomorrow.,DELAY
+I can't get to this right now.,DELAY
+I cannot find the termination penalties,OTHER
+need assistance checking the early exit fees,OTHER
+Can we reschedule the timeline?,DELAY
+No problem at all.,APPROVAL
+Can we reschedule the timeline?,DELAY
+problems with canceling purchase {{Order Number}},TASK
+Consider it done.,APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+Could we delay this?,DELAY
+want help to see the termination charge,OTHER
+assistance canceling purchase {{Order Number}},TASK
+assistance cancelling purchase {{Order Number}},TASK
+Could we delay this?,DELAY
+I'll take care of it.,APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+assistance checking the early exit charges,OTHER
+I'll take care of it.,APPROVAL
+I need help canceling purchase {{Order Number}},TASK
+i need help seeing the early termination charge,OTHER
+I need more time for this. How about next week?,DELAY
+I will get that handled right away.,APPROVAL
+"Alright, that works.",APPROVAL
+I'll take care of it.,APPROVAL
+Let's move the deadline to Friday.,DELAY
+Can we reschedule the timeline?,DELAY
+Consider it done.,APPROVAL
+whag do i need to do to cancel order {{Order Number}},TASK
+I need more time for this. How about next week?,DELAY
+where can i check the termination penalties,OTHER
+"Yep, consider it submitted.",APPROVAL
+I'll do that immediately.,APPROVAL
+"Okay, I can do that.",APPROVAL
+Let's delay this until tomorrow.,DELAY
+I would like to check the early termination fees,OTHER
+"I need to see the cancellation fee, can you help me?",OTHER
+I need more time for this. How about next week?,DELAY
+where to check the withdrawal penalty?,OTHER
+I can't get to this right now.,DELAY
+I'll do that immediately.,APPROVAL
+I have a problem with cancelling order {{Order Number}},TASK
+I need more time for this. How about next week?,DELAY
+canceling order {{Order Number}},TASK
+I can't afford order {{Order Number}},TASK
+"Yep, consider it submitted.",APPROVAL
+"I can't afford this item, I try to cancel order {{Order Number}}",TASK
+I need more time for this. How about next week?,DELAY
+Let's delay this until tomorrow.,DELAY
+i dont know how i can cancel purchase {{Order Number}},TASK
+how to see the withdrawal fee?,OTHER
+I'll take care of it.,APPROVAL
+can you help me to cancel purchase {{Order Number}}?,TASK
+Yeah absolutely.,APPROVAL
+i want help to see the termination charges,OTHER
+No problem at all.,APPROVAL
+i want help checking the early exit penalty,OTHER
+I will get that handled right away.,APPROVAL
+i need help with canceling order {{Order Number}},TASK
+I need more time for this. How about next week?,DELAY
+I'll do that immediately.,APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+"Alright, that works.",APPROVAL
+I'll take care of it.,APPROVAL
+I need more time for this. How about next week?,DELAY
+I have to check the withdrawal penalties,OTHER
+can you help me canceling purchase {{Order Number}}?,TASK
+what do I have to do to see the early exit charge?,OTHER
+show me the early exit penalty,OTHER
+I'm going to need to postpone this.,DELAY
+I need assistance with cancelling order {{Order Number}},TASK
+I have got to cancel purchase {{Order Number}},TASK
+I don't know how to see the early termination charges,OTHER
+"Okay, I can do that.",APPROVAL
+Could we delay this?,DELAY
+how to see the cancellation penalty,OTHER
+"I have got to cancel purchase {{Order Number}}, how do I do it?",TASK
+help me cancel ordere {{Order Number}},TASK
+I need more time for this. How about next week?,DELAY
+is it possible to cancel purchase {{Order Number}},TASK
+I'll do that immediately.,APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+I do not know how to cancel purchase {{Order Number}},TASK
+where do I see the termination penalties?,OTHER
+I have got to cancel purchase {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+"Okay, I can do that.",APPROVAL
+want help to see the withdrawal charges,OTHER
+I'm going to need to postpone this.,DELAY
+where can I cancel order {{Order Number}}?,TASK
+i need help to check the cancellation penalty,OTHER
+Let's move the deadline to Friday.,DELAY
+where to cancel purchase {{Order Number}},TASK
+"Sure thing, I'll review it.",APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+I'm going to need to postpone this.,DELAY
+"Yep, consider it submitted.",APPROVAL
+wanna check the termination penalties,OTHER
+I'm going to need to postpone this.,DELAY
+assistance with cancelling purchase {{Order Number}},TASK
+where do i check the withdrawal charges,OTHER
+how to check the early termination penalty?,OTHER
+I'm trying to see the cancellation fee,OTHER
+"Okay, I can do that.",APPROVAL
+Let's move the deadline to Friday.,DELAY
+I need help  checking the withdrawal charges,OTHER
+"I ordered some item, cancel purchase {{Order Number}}",TASK
+"Got it, I'm on it.",APPROVAL
+i want help canceling purchase {{Order Number}},TASK
+can you help me checking the termination charges?,OTHER
+how do i cancel order {{Order Number}},TASK
+assistance seeing the termination charge,OTHER
+check cancellation charges,OTHER
+I'll take care of it.,APPROVAL
+I need more time for this. How about next week?,DELAY
+Yeah absolutely.,APPROVAL
+I'm going to need to postpone this.,DELAY
+Could we delay this?,DELAY
+I will get that handled right away.,APPROVAL
+i dont khow how to cancel order {{Order Number}},TASK
+I need assistance cancelling order {{Order Number}},TASK
+what do I have to do to see the withdrawal charge?,OTHER
+"Okay, I can do that.",APPROVAL
+"Alright, that works.",APPROVAL
+No problem at all.,APPROVAL
+I don't know what to do to see the early termination charges,OTHER
+I want help cancellkng purchase {{Order Number}},TASK
+I can't get to this right now.,DELAY
+Can we push this back a bit?,DELAY
+I need assistance with canceling purchase {{Order Number}},TASK
+I need help to cancel purchase {{Order Number}},TASK
+want help canceling purchase {{Order Number}},TASK
+I will get that handled right away.,APPROVAL
+"Alright, that works.",APPROVAL
+I need more time for this. How about next week?,DELAY
+Could we delay this?,DELAY
+"I need to see the early exit penalties, can I get some help?",OTHER
+I'll take care of it.,APPROVAL
+No problem at all.,APPROVAL
+Yeah absolutely.,APPROVAL
+I try to see the termination fee,OTHER
+I don't know how I can check the withdrawal penalty,OTHER
+seeing withdrawal penalty,OTHER
+Yeah absolutely.,APPROVAL
+I'll take care of it.,APPROVAL
+help me to see the early exit fee,OTHER
+i want help to see the early termination charge,OTHER
+I need help to check the early exit penalty,OTHER
+assistance cancelling purchase {{Order Number}},TASK
+i need assistance checking the damn cancellation charge,OTHER
+Could we delay this?,DELAY
+I need assistance to check the termination charges,OTHER
+I can't get to this right now.,DELAY
+No problem at all.,APPROVAL
+I'll take care of it.,APPROVAL
+I can't get to this right now.,DELAY
+I do not know how to see the termination fees,OTHER
+"Got it, I'm on it.",APPROVAL
+Can we push this back a bit?,DELAY
+"Yep, consider it submitted.",APPROVAL
+"Yep, consider it submitted.",APPROVAL
+Yeah absolutely.,APPROVAL
+would it be possible to cancel purchase {{Order Number}},TASK
+I do not know what I have to do to see the termination fee,OTHER
+I need assistance to check the goddamn withdrawal charge,OTHER
+"Alright, that works.",APPROVAL
+i have to check the withdrawal charge,OTHER
+I need help to see the early exit fees,OTHER
+Yeah absolutely.,APPROVAL
+Can we reschedule the timeline?,DELAY
+I need assistance cancelling purchase {{Order Number}},TASK
+can you help me to check the early termination charge ?,OTHER
+i need assistance to check the cancellation fee,OTHER
+I will get that handled right away.,APPROVAL
+could you help me to cancel purchase {{Order Number}}?,TASK
+i have got to check the cvancellation penalty how to do it,OTHER
+see early exit penalties,OTHER
+Yeah absolutely.,APPROVAL
+Let's move the deadline to Friday.,DELAY
+I have problems with canceling purchase {{Order Number}},TASK
+"Yep, consider it submitted.",APPROVAL
+Can we reschedule the timeline?,DELAY
+Consider it done.,APPROVAL
+I would like to cancel purchase {{Order Number}},TASK
+I need help seeing the cancellation penalty,OTHER
+how to see the cancellation fees?,OTHER
+help me to cancel purchase {{Order Number}},TASK
+I need help with cancellng order {{Order Number}},TASK
+"I want to see the cancellation charges, help me",OTHER
+I can't get to this right now.,DELAY
+No problem at all.,APPROVAL
+Can we reschedule the timeline?,DELAY
+I will get that handled right away.,APPROVAL
+help seeing the early termination fees,OTHER
+Could we delay this?,DELAY
+I will get that handled right away.,APPROVAL
+"Got it, I'm on it.",APPROVAL
+Can we push this back a bit?,DELAY
+I will get that handled right away.,APPROVAL
+I'm going to need to postpone this.,DELAY
+"Got it, I'm on it.",APPROVAL
+can I see the termination charges?,OTHER
+"Alright, that works.",APPROVAL
+Let's delay this until tomorrow.,DELAY
+I would like to cancel purchase {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+I can't get to this right now.,DELAY
+Can we reschedule the timeline?,DELAY
+"Alright, that works.",APPROVAL
+Could we delay this?,DELAY
+"Alright, that works.",APPROVAL
+I need more time for this. How about next week?,DELAY
+Could we delay this?,DELAY
+i have problems with canceling order {{Order Number}},TASK
+I wantto see the termination charge,OTHER
+"I have to see the early exit fee, I need help",OTHER
+Could we delay this?,DELAY
+"Got it, I'm on it.",APPROVAL
+I'll do that immediately.,APPROVAL
+I'll take care of it.,APPROVAL
+Could we delay this?,DELAY
+is it possible to check the early termination charge?,OTHER
+withdrawal penalties,OTHER
+I'll do that immediately.,APPROVAL
+No problem at all.,APPROVAL
+Consider it done.,APPROVAL
+I will get that handled right away.,APPROVAL
+can you help me seeing the withdrawal penalty?,OTHER
+need assistance seeing the termination charge,OTHER
+I will get that handled right away.,APPROVAL
+i cannot find anything about the early termination charge,OTHER
+Let's delay this until tomorrow.,DELAY
+Yeah absolutely.,APPROVAL
+i need help cancelling puchase {{Order Number}},TASK
+can I check the withdrawal penalty?,OTHER
+"I have got to see the cancellation charge, can you help me?",OTHER
+I can't get to this right now.,DELAY
+"I have to check the withdrawal fees, could you help me ?",OTHER
+help to cancel order {{Order Number}},TASK
+"Alright, that works.",APPROVAL
+I do not know how to check the cancellation charge,OTHER
+question about cancelling purchase {{Order Number}},TASK
+I'll take care of it.,APPROVAL
+Can we push this back a bit?,DELAY
+I'm going to need to postpone this.,DELAY
+Can we push this back a bit?,DELAY
+question about cancelling purchase {{Order Number}},TASK
+No problem at all.,APPROVAL
+what do I need to do to see the early exit penalty?,OTHER
+I need help cancelling order {{Order Number}},TASK
+"Alright, that works.",APPROVAL
+can you help me checking the early exit fee?,OTHER
+where do I cancel purchase {{Order Number}}?,TASK
+I don't know what to do to cancel purchase {{Order Number}},TASK
+I want assistance to cancel order {{Order Number}},TASK
+Could we delay this?,DELAY
+I need help with cancelling order {{Order Number}},TASK
+I'll take care of it.,APPROVAL
+I need more time for this. How about next week?,DELAY
+Let's delay this until tomorrow.,DELAY
+I'd like to see the withdrwaal fee how can i do it,OTHER
+I will get that handled right away.,APPROVAL
+I'm trying to see the early exit charge,OTHER
+I need help with cancelling purhase {{Order Number}},TASK
+need help with canceling purchase {{Order Number}},TASK
+"Alright, that works.",APPROVAL
+can i see the cancellation charges,OTHER
+I have to see the withdrawal penalties,OTHER
+where can I check the withdrawal charge?,OTHER
+helpme seeing the early exit fee,OTHER
+Let's move the deadline to Friday.,DELAY
+help with canceling purchase {{Order Number}},TASK
+I'll take care of it.,APPROVAL
+I can't get to this right now.,DELAY
+"Okay, I can do that.",APPROVAL
+Let's move the deadline to Friday.,DELAY
+I will get that handled right away.,APPROVAL
+what do I have to do to cancel purchase {{Order Number}}?,TASK
+can you shlw me the termination charges?,OTHER
+Can we push this back a bit?,DELAY
+Could we delay this?,DELAY
+how could icancel purchase {{Order Number}},TASK
+No problem at all.,APPROVAL
+Consider it done.,APPROVAL
+Can we push this back a bit?,DELAY
+"Got it, I'm on it.",APPROVAL
+can you show me the termination fees?,OTHER
+"Okay, I can do that.",APPROVAL
+I need help with cancelling purchase {{Order Number}},TASK
+"Okay, I can do that.",APPROVAL
+Let's delay this until tomorrow.,DELAY
+I want to check the early termination penalty,OTHER
+check the early termination penalties,OTHER
+"Okay, I can do that.",APPROVAL
+I'll do that immediately.,APPROVAL
+I can't get to this right now.,DELAY
+I do not know how to see the termination charges,OTHER
+help with cancelling purchase {{Order Number}},TASK
+how much will ya charge me if i cancel the contract,OTHER
+"Alright, that works.",APPROVAL
+have a question abut canceling purchase {{Order Number}},TASK
+Consider it done.,APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+"Got it, I'm on it.",APPROVAL
+I'm going to need to postpone this.,DELAY
+i do not know how to check the early termination fee,OTHER
+I do not know what to do to check the termination charges,OTHER
+"Sure thing, I'll review it.",APPROVAL
+I need more time for this. How about next week?,DELAY
+I am trying to cancel order {{Order Number}},TASK
+can I check the early termination penalty?,OTHER
+"I do not want my last bloody item, cancel order {{Order Number}}",TASK
+"Okay, I can do that.",APPROVAL
+I'm going to need to postpone this.,DELAY
+can you help me canceling order {{Order Number}}?,TASK
+I'm going to need to postpone this.,DELAY
+i can no longer afford order {{Order Number}},TASK
+i need assistance cancelling uprchase {{Order Number}},TASK
+where can I cancel purchase {{Order Number}}?,TASK
+I can't get to this right now.,DELAY
+Consider it done.,APPROVAL
+Let's move the deadline to Friday.,DELAY
+Can we reschedule the timeline?,DELAY
+I need more time for this. How about next week?,DELAY
+i do not know how i can see the cancellation charge,OTHER
+how could I cancel purchase {{Order Number}}?,TASK
+Can we push this back a bit?,DELAY
+I can't get to this right now.,DELAY
+I'll do that immediately.,APPROVAL
+I'm going to need to postpone this.,DELAY
+No problem at all.,APPROVAL
+see the withdrawal penalties,OTHER
+i need help seeing the cancellation fee,OTHER
+I can't get to this right now.,DELAY
+"Alright, that works.",APPROVAL
+Can we reschedule the timeline?,DELAY
+I will get that handled right away.,APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+I'll take care of it.,APPROVAL
+Let's move the deadline to Friday.,DELAY
+i have to see the early exit chrge can i get some help,OTHER
+Let's delay this until tomorrow.,DELAY
+I'm trying to cancel purchase {{Order Number}},TASK
+I'll take care of it.,APPROVAL
+Let's move the deadline to Friday.,DELAY
+Let's delay this until tomorrow.,DELAY
+No problem at all.,APPROVAL
+want help checking the early exit fee,OTHER
+I want assistance to cancel purchase {{Order Number}},TASK
+I want assistance cancelling purchase {{Order Number}},TASK
+I need more time for this. How about next week?,DELAY
+Could we delay this?,DELAY
+assistance seeing the cancellation charge,OTHER
+Let's move the deadline to Friday.,DELAY
+"Okay, I can do that.",APPROVAL
+could you help me canceling purchase {{Order Number}}?,TASK
+I will get that handled right away.,APPROVAL
+Let's delay this until tomorrow.,DELAY
+Can we push this back a bit?,DELAY
+need assistance checking the early termination fee,OTHER
+Consider it done.,APPROVAL
+help me to see the cancellation fee,OTHER
+Could we delay this?,DELAY
+Let's delay this until tomorrow.,DELAY
+i want assistance to cancel order {{Order Number}},TASK
+"Okay, I can do that.",APPROVAL
+No problem at all.,APPROVAL
+I will get that handled right away.,APPROVAL
+I try to cancel purchase {{Order Number}},TASK
+I need more time for this. How about next week?,DELAY
+I have a problem with cancelling purchase {{Order Number}},TASK
+I'm going to need to postpone this.,DELAY
+I can't get to this right now.,DELAY
+need assistance canceling order {{Order Number}},TASK
+Could we delay this?,DELAY
+I can't get to this right now.,DELAY
+"I have gotr to cancel order {{Order Number}}, I need help",TASK
+i need assistance to check the early terminaion charge,OTHER
+can you help me checking the bloody cancellation penalty?,OTHER
+problems with cnceling purchase {{Order Number}},TASK
+Let's delay this until tomorrow.,DELAY
+can uhelp me check the bloody early termination charge,OTHER
+I'll take care of it.,APPROVAL
+Let's delay this until tomorrow.,DELAY
+help checking the termmination fees,OTHER
+I'll take care of it.,APPROVAL
+Consider it done.,APPROVAL
+i cant find anything about the cancellation fees,OTHER
+I have to check the cancellation charge,OTHER
+I don't know what I have to do to see the early exit charge,OTHER
+I do not know what to do to check the early exit fees,OTHER
+Let's move the deadline to Friday.,DELAY
+Could we delay this?,DELAY
+I will get that handled right away.,APPROVAL
+i need help with cancelling purchase {{Order Number}},TASK
+"Sure thing, I'll review it.",APPROVAL
+Let's move the deadline to Friday.,DELAY
+"Sure thing, I'll review it.",APPROVAL
+"Got it, I'm on it.",APPROVAL
+i nee help to cancel order {{Order Number}},TASK
+I can't get to this right now.,DELAY
+i need assistance cancelling purchase {{Order Number}},TASK
+camceling order {{Order Number}},TASK
+want assistance to cancel pyrchase {{Order Number}},TASK
+cancel purchase {{Order Number}},TASK
+show cancellation charges,OTHER
+No problem at all.,APPROVAL
+Let's move the deadline to Friday.,DELAY
+I can't get to this right now.,DELAY
+I don't want purchase {{Order Number}},TASK
+I'm trying to check  the termination fee,OTHER
+I'm going to need to postpone this.,DELAY
+Ineed assistance to see the withdrawal charges,OTHER
+what do I need to do to check the withdrawal fee?,OTHER
+"Alright, that works.",APPROVAL
+Could we delay this?,DELAY
+Can we push this back a bit?,DELAY
+I have an question about cancelling order {{Order Number}},TASK
+"I can no longer afford order {{Order Number}}, can I cancel it?",TASK
+I can't get to this right now.,DELAY
+I do not know how I can cancel purchase {{Order Number}},TASK
+problem with canceling purchase {{Order Number}},TASK
+I need help cancelling oredr {{Order Number}},TASK
+what is the early termination fee?,OTHER
+"Sure thing, I'll review it.",APPROVAL
+what do I need to do to cancel purchase {{Order Number}}?,TASK
+where can I check the termination fees?,OTHER
+I'll take care of it.,APPROVAL
+want assistance to check the early exit fee,OTHER
+I want help to check the termnation fees,OTHER
+help seeing the early termination fee,OTHER
+could ya help me cancel order {{Order Number}},TASK
+I'll take care of it.,APPROVAL
+"I bought some product, I want to cancel order {{Order Number}}",TASK
+need help cancelling purchase {{Order Number}},TASK
+No problem at all.,APPROVAL
+I can't get to this right now.,DELAY
+No problem at all.,APPROVAL
+I want assistance seeing the cancellation charge,OTHER
+cancel purchase {{Order Number}},TASK
+Could we delay this?,DELAY
+need assistance canceling order {{Order Number}},TASK
+assistance to check the early exit penalty,OTHER
+"Okay, I can do that.",APPROVAL
+assistance checking the cancellation charges,OTHER
+"Alright, that works.",APPROVAL
+Let's move the deadline to Friday.,DELAY
+what do I ned to do to cancel order {{Order Number}}?,TASK
+where do i check the termination penalty,OTHER
+what do I have to do to cancel order {{Order Number}}?,TASK
+i need help to see the cancellation charges,OTHER
+how to cancel purchase {{Order Number}}?,TASK
+Consider it done.,APPROVAL
+i cant find the bloody early exit fee could yahelp me,OTHER
+I need more time for this. How about next week?,DELAY
+I don't kow how to see the withdrawal penalty,OTHER
+Can we reschedule the timeline?,DELAY
+"I have to see the withdrawal penalties, help me",OTHER
+where to check te termination charges,OTHER
+No problem at all.,APPROVAL
+I need assistnce seeing the termination penalty,OTHER
+Let's move the deadline to Friday.,DELAY
+i want help tosee the withdrawal fee,OTHER
+I need assistance to see the termination charges,OTHER
+assistance with cancelling purchase {{Order Number}},TASK
+Consider it done.,APPROVAL
+Can we reschedule the timeline?,DELAY
+i dont know how i can cancel purchase {{Order Number}},TASK
+"Got it, I'm on it.",APPROVAL
+i dont know  how i can see the cancellation penalty,OTHER
+"Got it, I'm on it.",APPROVAL
+Let's move the deadline to Friday.,DELAY
+how do I see the early exit fee?,OTHER
+I need assistance checking the cancellation charges,OTHER
+I don't know how I can cancel purchase {{Order Number}},TASK
+"Got it, I'm on it.",APPROVAL
+I can't find the damn cancellation penalty,OTHER
+"Alright, that works.",APPROVAL
+show early termination ppenalties,OTHER
+"Sure thing, I'll review it.",APPROVAL
+Could we delay this?,DELAY
+Let's move the deadline to Friday.,DELAY
+wanna see the early exit penalty how can i do it,OTHER
+I need more time for this. How about next week?,DELAY
+can you show me the withdrawal fee?,OTHER
+I need more time for this. How about next week?,DELAY
+Can we reschedule the timeline?,DELAY
+can you help me to see the early exit charge?,OTHER
+I need help cancelling purchase {{Order Number}},TASK
+is it possible to cancel order {{Order Number}} ?,TASK
+I can no longer pay for order {{Order Number}},TASK
+I need assistance to cancel order {{Order Number}},TASK
+Could we delay this?,DELAY
+Could we delay this?,DELAY
+I do not know how I can check theearly exit penalty,OTHER
+"Okay, I can do that.",APPROVAL
+Yeah absolutely.,APPROVAL
+I need more time for this. How about next week?,DELAY
+Let's move the deadline to Friday.,DELAY
+i do not know how to see the cancellation penalty,OTHER
+I'll take care of it.,APPROVAL
+can you show me the withdrawal charge?,OTHER
+checking termination charge,OTHER
+i want assistance canceling order {{Order Number}},TASK
+i dont know how i can cancel order {{Order Number}},TASK
+Consider it done.,APPROVAL
+I need help with cancelling purchase {{Order Number}},TASK
+I need more time for this. How about next week?,DELAY
+were do I see the early termination charges?,OTHER
+i do not know how to cancel order {{Order Number}},TASK
+Consider it done.,APPROVAL
+need to check the withdrawal penalty will uhelp me,OTHER
+Let's delay this until tomorrow.,DELAY
+can you help me canceling order {{Order Number}}?,TASK
+Could we delay this?,DELAY
+Yeah absolutely.,APPROVAL
+can I see the termination penalty?,OTHER
+Can we push this back a bit?,DELAY
+Can we push this back a bit?,DELAY
+how to check the fucking early termination charge?,OTHER
+i do not want these article i try to cancel order {{Order Number}},TASK
+how to check the early exit penalties?,OTHER
+Can we push this back a bit?,DELAY
+I'll take care of it.,APPROVAL
+I need more time for this. How about next week?,DELAY
+i need assistance with canceling order {{Order Number}},TASK
+Let's delay this until tomorrow.,DELAY
+I don't know how I can check the cancellation fee,OTHER
+"Alright, that works.",APPROVAL
+"I cannot find the withdrawal penalty, could you help me?",OTHER
+I do not know how to cancel order {{Order Number}},TASK
+I have to see the early exit penalties,OTHER
+i want assistance to cancel order {{Order Number}},TASK
+canceling purchase {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+Consider it done.,APPROVAL
+have a question about cancelling order {{Order Number}},TASK
+how can i cancel purchase {{Order Number}},TASK
+Can we reschedule the timeline?,DELAY
+where to see the early termination fee?,OTHER
+I can't aford order {{Order Number}},TASK
+Can we reschedule the timeline?,DELAY
+"I want to check the fucking withdrawal fee, how can I do it?",OTHER
+I need more time for this. How about next week?,DELAY
+I'm going to need to postpone this.,DELAY
+"Sure thing, I'll review it.",APPROVAL
+Let's delay this until tomorrow.,DELAY
+checking early exit charge,OTHER
+can you help me see the withdrawal penalties?,OTHER
+Can we push this back a bit?,DELAY
+I'll take care of it.,APPROVAL
+i need assistance with canceling order {{Order Number}},TASK
+I would like to cancel purchase {{Order Number}},TASK
+No problem at all.,APPROVAL
+I'm going to need to postpone this.,DELAY
+Could we delay this?,DELAY
+where can I cancel purchase {{Order Number}}?,TASK
+can you help me cancel purchase {{Order Number}}?,TASK
+can you help me cancel purchase {{Order Number}}?,TASK
+what do I have to do to cancel purchase {{Order Number}}?,TASK
+"Okay, I can do that.",APPROVAL
+I need help to see the termination fee,OTHER
+I need assistance canceling purchase {{Order Number}},TASK
+I will get that handled right away.,APPROVAL
+"Yep, consider it submitted.",APPROVAL
+problem with canceling purchase {{Order Number}},TASK
+I can no longer pay for purchase {{Order Number}},TASK
+can you help me see the withdrawal charge?,OTHER
+I can't get to this right now.,DELAY
+Can we push this back a bit?,DELAY
+how could I check the goddamn termination fee?,OTHER
+I'll take care of it.,APPROVAL
+Yeah absolutely.,APPROVAL
+Consider it done.,APPROVAL
+where can I see the temrination fees?,OTHER
+show me the withdrawal charges,OTHER
+Can we push this back a bit?,DELAY
+I will get that handled right away.,APPROVAL
+is it possible to see the termination fees,OTHER
+I can't find the early terminatuon penalty,OTHER
+I have a problem witrh cancelling purchase {{Order Number}},TASK
+"I bought some items, cancel order {{Order Number}}",TASK
+i dont know how to cancel purchase {{Order Number}},TASK
+I will get that handled right away.,APPROVAL
+I'll take care of it.,APPROVAL
+I will get that handled right away.,APPROVAL
+I do not know how I can see the withdrawal fee,OTHER
+"I have bought some items, help canceling purchase {{Order Number}}",TASK
+"Got it, I'm on it.",APPROVAL
+No problem at all.,APPROVAL
+i have to check the termination charges how to do it,OTHER
+help cancelling my bloody purchase,TASK
+Consider it done.,APPROVAL
+"I can't find the cancellation penalties, can you help me?",OTHER
+I'll do that immediately.,APPROVAL
+Can we reschedule the timeline?,DELAY
+Yeah absolutely.,APPROVAL
+I need more time for this. How about next week?,DELAY
+I need assistance to cancel purchase {{Order Number}},TASK
+I need help with cancelling order {{Order Number}},TASK
+I am trying to cancel purchaes {{Order Number}},TASK
+I'll take care of it.,APPROVAL
+I'll take care of it.,APPROVAL
+what do I ned to do to cancel order {{Order Number}}?,TASK
+No problem at all.,APPROVAL
+"I have to see the cancellation charges, help me",OTHER
+where can i see the termniation penalty,OTHER
+need help checking trhe early exit charge,OTHER
+I can't get to this right now.,DELAY
+i dont know what to do to see the termination penalty,OTHER
+I have problems with canceling purchase {{Order Number}},TASK
+where to check the termination fee?,OTHER
+cancel purchase370795561790,TASK
+Could we delay this?,DELAY
+withrdawal penalty,OTHER
+I cannot find the termination charge,OTHER
+could I check the termination fee?,OTHER
+"I need to see the withdrawal fee, how to do it?",OTHER
+help seeing the fucking cancellation charges,OTHER
+i try to cancel order {{Order Number}},TASK
+I'm going to need to postpone this.,DELAY
+I have to check the withdrawal fee,OTHER
+I will get that handled right away.,APPROVAL
+I will get that handled right away.,APPROVAL
+where can i check the early exit charges,OTHER
+I'll do that immediately.,APPROVAL
+what do I need to do to see the early termination penalty?,OTHER
+termination charges,OTHER
+i have got to see the early termination charges,OTHER
+I'll do that immediately.,APPROVAL
+I'll do that immediately.,APPROVAL
+where to check the termination fees?,OTHER
+I'll do that immediately.,APPROVAL
+I need more time for this. How about next week?,DELAY
+Could we delay this?,DELAY
+Can we reschedule the timeline?,DELAY
+I will get that handled right away.,APPROVAL
+assistance to see thd early termination fee,OTHER
+"Sure thing, I'll review it.",APPROVAL
+i dont want order {{Order Number}},TASK
+I do not know how to cancel purchase {{Order Number}},TASK
+I can't get to this right now.,DELAY
+cancelling order {{Order Number}},TASK
+Let's delay this until tomorrow.,DELAY
+I don't know how I can chek the early exit charge,OTHER
+"Okay, I can do that.",APPROVAL
+I'll take care of it.,APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+I will get that handled right away.,APPROVAL
+check the early termination fee,OTHER
+"Got it, I'm on it.",APPROVAL
+Let's move the deadline to Friday.,DELAY
+can you help me cancelling purchase {{Order Number}}?,TASK
+I can't get to this right now.,DELAY
+"Yep, consider it submitted.",APPROVAL
+show cancellation penalties,OTHER
+No problem at all.,APPROVAL
+I want assistance to cancle purchase {{Order Number}},TASK
+I do not know how to see the withdrawal charges,OTHER
+I have to cancel purchase {{Order Number}},TASK
+"Got it, I'm on it.",APPROVAL
+Could we delay this?,DELAY
+I need more time for this. How about next week?,DELAY
+Could we delay this?,DELAY
+Can we push this back a bit?,DELAY
+No problem at all.,APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+cancel order {{Order Number}},TASK
+"Okay, I can do that.",APPROVAL
+Can we push this back a bit?,DELAY
+i have problems with canceling order {{Order Number}},TASK
+i want help seeing the termination penalty,OTHER
+I can't find anything about the withdrawal charges,OTHER
+"Sure thing, I'll review it.",APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+I want to cancle purchase {{Order Number}},TASK
+"I have ordered some article, cancel purchase {{Order Number}}",TASK
+where to see the cancellation fee?,OTHER
+Can we push this back a bit?,DELAY
+i need help to see the cancellation penalty,OTHER
+Let's delay this until tomorrow.,DELAY
+I need assistance to cancel order {{Order Number}},TASK
+Yeah absolutely.,APPROVAL
+where to see the termination charges,OTHER
+"I purchased some items, I want to cancel order {{Order Number}}",TASK
+i need help seeing the withdrawal fee,OTHER
+Let's move the deadline to Friday.,DELAY
+where do I check the early termination charges?,OTHER
+want assistance cancelling purchase {{Order Number}},TASK
+Can we reschedule the timeline?,DELAY
+I need more time for this. How about next week?,DELAY
+"I can't find the cancellation penalty, can you help me?",OTHER
+I will get that handled right away.,APPROVAL
+I have  to see the early termination fee,OTHER
+where  do i check the withdrawal penalties,OTHER
+I cannot find the early termination charges,OTHER
+No problem at all.,APPROVAL
+where can i see the ealry exit charge,OTHER
+how do I cancel purchae {{Order Number}}?,TASK
+how do i cancel order {{Order Number}},TASK
+see the early exit charges,OTHER
+Yeah absolutely.,APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+"Got it, I'm on it.",APPROVAL
+need to check the early exit fees,OTHER
+Let's move the deadline to Friday.,DELAY
+problem with cancelling order {{Order Number}},TASK
+help me to check the withdrawal fees,OTHER
+I'm going to need to postpone this.,DELAY
+how can I cancel purchase {{Order Number}}?,TASK
+"Okay, I can do that.",APPROVAL
+I want help canceling order {{Order Number}},TASK
+I need to see the early exit fees,OTHER
+where could I check the goddamn cancellation charge?,OTHER
+I'm going to need to postpone this.,DELAY
+help with canceling purchase {{Order Number}},TASK
+I need more time for this. How about next week?,DELAY
+Let's delay this until tomorrow.,DELAY
+I'm going to need to postpone this.,DELAY
+Yeah absolutely.,APPROVAL
+Can we push this back a bit?,DELAY
+"Alright, that works.",APPROVAL
+need help seeing the early exig fee,OTHER
+"I do not want the item I purchased, can I cancel the order?",TASK
+Could we delay this?,DELAY
+want help ot check the withdrawal charge,OTHER
+I'm going to need to postpone this.,DELAY
+"I do not want this article, cancel order {{Order Number}}",TASK
+need assistance seeing the cancellation penalty,OTHER
+Consider it done.,APPROVAL
+"I want to see the termination fees, can you help me?",OTHER
+Can we push this back a bit?,DELAY
+Let's delay this until tomorrow.,DELAY
+"Yep, consider it submitted.",APPROVAL
+Could we delay this?,DELAY
+can ushow me the cancellation fees,OTHER
+Let's move the deadline to Friday.,DELAY
+I need assistance to see the early exit fee,OTHER
+I want assistance seeing the early exit charges,OTHER
+Let's move the deadline to Friday.,DELAY
+I need help with canceling purchase {{Order Number}},TASK
+assistance with canceling purchase {{Order Number}},TASK
+assistance seeing the termination penalty,OTHER
+where do i check the early termination charge,OTHER
+Can we reschedule the timeline?,DELAY
+help me check thee early termination penalties,OTHER
+Could we delay this?,DELAY
+"Yep, consider it submitted.",APPROVAL
+I'll take care of it.,APPROVAL
+i need help with cancelling order {{Order Number}},TASK
+I  want help checking the early exit penalties,OTHER
+I'll take care of it.,APPROVAL
+"I have to check the early exit charge, help me",OTHER
+i need assistance to cancel order {{Order Number}},TASK
+what do I need to do to cancel purchase {{Order Number}}?,TASK
+Let's move the deadline to Friday.,DELAY
+I need help seeing hte early exit charge,OTHER
+"I haave to check the termination charge, I need help",OTHER
+I'll take care of it.,APPROVAL
+Let's delay this until tomorrow.,DELAY
+want asistance canceling order {{Order Number}},TASK
+"Alright, that works.",APPROVAL
+Let's move the deadline to Friday.,DELAY
+i no longer want purchase  {{Order Number}},TASK
+where can I see the early termination penalty?,OTHER
+"I purchased some product, cancel order {{Order Number}}",TASK
+what is the fee for canceling the contract?,OTHER
+i have to check the termination fees,OTHER
+Let's move the deadline to Friday.,DELAY
+camceling order {{Order Number}},TASK
+I have got to cancel purcahse {{Order Number}},TASK
+where do I check the early exit charges?,OTHER
+I'll take care of it.,APPROVAL
+assistance canceling order {{Order Number}},TASK
+I want assistance canceling order {{Order Number}},TASK
+No problem at all.,APPROVAL
+Can we push this back a bit?,DELAY
+Let's move the deadline to Friday.,DELAY
+Let's move the deadline to Friday.,DELAY
+"Sure thing, I'll review it.",APPROVAL
+Can we push this back a bit?,DELAY
+"Got it, I'm on it.",APPROVAL
+No problem at all.,APPROVAL
+assistance canceling purchase {{Order Number}},TASK
+i do not know how i can cancel order {{Order Number}},TASK
+Can we reschedule the timeline?,DELAY
+No problem at all.,APPROVAL
+i wan help to cancel purchase {{Order Number}},TASK
+I need assistance canceling purchase {{Order Number}},TASK
+No problem at all.,APPROVAL
+I can't get to this right now.,DELAY
+Consider it done.,APPROVAL
+Let's delay this until tomorrow.,DELAY
+problem with cancelling purchase {{Order Number}},TASK
+"Yep, consider it submitted.",APPROVAL
+i need assistance to cancel order {{Order Number}},TASK
+I'll take care of it.,APPROVAL
+No problem at all.,APPROVAL
+I'm going to need to postpone this.,DELAY
+want assistance to cancel order  {{Order Number}},TASK
+I do not know how I could cancel purchase {{Order Number}},TASK
+I want assistance canceling order {{Order Number}},TASK
+I try to cancel purchase {{Order Number}},TASK
+"Alright, that works.",APPROVAL
+termination fees,OTHER
+"I bought some article, help canceling order {{Order Number}}",TASK
+Can we reschedule the timeline?,DELAY
+i want assistance canceling purchase {{Order Number}},TASK
+No problem at all.,APPROVAL
+I'll take care of it.,APPROVAL
+cancel purchase {{Order Number}},TASK
+what is the early exit penalty,OTHER
+i need assistance canceling purchase {{Order Number}},TASK
+"Yep, consider it submitted.",APPROVAL
+No problem at all.,APPROVAL
+i need help to see the early exit charrges,OTHER
+canceling purchase {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+I want help to cancle purchase {{Order Number}},TASK
+No problem at all.,APPROVAL
+i cant pay for order {{Order Number}},TASK
+how much will you charge me for canceling the contract?,OTHER
+No problem at all.,APPROVAL
+Consider it done.,APPROVAL
+I do not know how to check the withdrawal charges,OTHER
+problems with cancelling purchase {{Order Number}},TASK
+Yeah absolutely.,APPROVAL
+No problem at all.,APPROVAL
+I need more time for this. How about next week?,DELAY
+I can't get to this right now.,DELAY
+I'll take care of it.,APPROVAL
+Can we push this back a bit?,DELAY
+"Okay, I can do that.",APPROVAL
+Yeah absolutely.,APPROVAL
+"Alright, that works.",APPROVAL
+Can we push this back a bit?,DELAY
+I can no longer pay for purchase {{Order Number}},TASK
+I'll take care of it.,APPROVAL
+how to see the early termination charges?,OTHER
+Let's move the deadline to Friday.,DELAY
+Consider it done.,APPROVAL
+Could we delay this?,DELAY
+help me cancel purchase {{Order Number}},TASK
+i dont know how to check the cancellation charge,OTHER
+"Yep, consider it submitted.",APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+help canceling order {{Order Number}},TASK
+i have to sede the cancellation charge,OTHER
+I can't get to this right now.,DELAY
+seeing cancellation fees,OTHER
+Let's move the deadline to Friday.,DELAY
+"Yep, consider it submitted.",APPROVAL
+show me the cancellation penalty,OTHER
+I'll take care of it.,APPROVAL
+Could we delay this?,DELAY
+Let's delay this until tomorrow.,DELAY
+I am trying to check the termination penalty,OTHER
+Can we reschedule the timeline?,DELAY
+i do not know how i can see the early exit penalties,OTHER
+can you help me checking the cancellation charge?,OTHER
+I need help to see the early exit charge,OTHER
+i dont want order {{Order Number}},TASK
+I can't get to this right now.,DELAY
+help me to see the termination chrages,OTHER
+"Alright, that works.",APPROVAL
+I need more time for this. How about next week?,DELAY
+I need helpto cancel order {{Order Number}},TASK
+I need more time for this. How about next week?,DELAY
+I need help cancelling order {{Order Number}},TASK
+I do not know what to do to see the early exit penalty,OTHER
+"Yep, consider it submitted.",APPROVAL
+"I have to see the cancellation penalties, how do I do it?",OTHER
+where do I cancel purchase {{Order Number}}?,TASK
+where do i see the withdrawal penalty,OTHER
+"Alright, that works.",APPROVAL
+can you help me cancelong purchase {{Order Number}}?,TASK
+No problem at all.,APPROVAL
+what do I need t do to check the cancellation charges?,OTHER
+I'll take care of it.,APPROVAL
+I will get that handled right away.,APPROVAL
+Let's move the deadline to Friday.,DELAY
+I need more time for this. How about next week?,DELAY
+assistance with canceling purchase {{Order Number}},TASK
+I'm going to need to postpone this.,DELAY
+"Alright, that works.",APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+Let's move the deadline to Friday.,DELAY
+I can't get to this right now.,DELAY
+what do I need to do to check the termination charge?,OTHER
+Yeah absolutely.,APPROVAL
+I need to ese the early exit fee,OTHER
+i need help to see the early termination charge,OTHER
+I do not know what to do to see the withdrawal penalties,OTHER
+where do I check the early termination fees?,OTHER
+I don't know how I can check the withdrawal fees,OTHER
+help to cancel purchase {{Order Number}},TASK
+"I can no longer afford purchase {{Order Number}}, cancel it",TASK
+problems with cancelling purchase {{Order Number}},TASK
+question about cancelling order {{Order Number}},TASK
+I will get that handled right away.,APPROVAL
+Let's delay this until tomorrow.,DELAY
+"I don't want this item, help me cancel purchase {{Order Number}}",TASK
+I'm going to need to postpone this.,DELAY
+assistance checking the withdrawal penalties,OTHER
+"Yep, consider it submitted.",APPROVAL
+I don't know how I could see the erly exit penalty,OTHER
+I need assistance canceling order {{Order Number}},TASK
+wanna check the iwthdrawal penalty,OTHER
+where do I check the termination fees?,OTHER
+I'll take care of it.,APPROVAL
+I do not know what I need to do to check the withdrawal fees,OTHER
+want help to check the early termination penalties,OTHER
+i can no longer afford order {{Order Number}} could i cancel it,TASK
+"Okay, I can do that.",APPROVAL
+i need assistance seeing the cancellation  charge,OTHER
+need to see hte goddamn early exit penalty how to do it,OTHER
+have problems with canceling order  {{Order Number}},TASK
+Consider it done.,APPROVAL
+I can't get to this right now.,DELAY
+assistance with canceling purchase {{Order Number}},TASK
+what do I need to do to cancel purchase {{Order Number}}?,TASK
+I don't know what I have to do to see the early exit fees,OTHER
+"Alright, that works.",APPROVAL
+problem with canceling purchase {{Order Number}},TASK
+canmcel order {{Order Number}},TASK
+i need help cancelling order {{Order Number}},TASK
+want help to cancel purchase {{Order Number}},TASK
+"Yep, consider it submitted.",APPROVAL
+I can't get to this right now.,DELAY
+I would like to cancel purchase {{Order Number}},TASK
+i dont want order {{Order Number}},TASK
+I'll do that immediately.,APPROVAL
+"I cannot find the withdrawal penalty, I need help",OTHER
+I need more time for this. How about next week?,DELAY
+I'm going to need to postpone this.,DELAY
+need help seeing the termination chaeges,OTHER
+I can't afford purchase {{Order Number}},TASK
+"I need to check the termination charge, how to do it?",OTHER
+Let's move the deadline to Friday.,DELAY
+Let's delay this until tomorrow.,DELAY
+"Yep, consider it submitted.",APPROVAL
+I'll do that immediately.,APPROVAL
+I need help with canceling order {{Order Number}},TASK
+what do I need to do to see the damn cancellation penalty?,OTHER
+is it possible to cancel purchase {{Order Number}},TASK
+"Alright, that works.",APPROVAL
+I need more time for this. How about next week?,DELAY
+"Alright, that works.",APPROVAL
+Let's delay this until tomorrow.,DELAY
+i have got to check the early exit fee can uhelp me,OTHER
+is it possible to see the early termination charges,OTHER
+i do not know how i can see the terminationpenalty,OTHER
+I will get that handled right away.,APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+how can I cancel purchase {{Order Number}}?,TASK
+I can't get to this right now.,DELAY
+No problem at all.,APPROVAL
+Could we delay this?,DELAY
+I need help with canceling order {{Order Number}},TASK
+have problems with canceling purchase {{Order Number}},TASK
+I don't know how I could cancel purchase {{Order Number}},TASK
+"Okay, I can do that.",APPROVAL
+"Yep, consider it submitted.",APPROVAL
+Consider it done.,APPROVAL
+need assistance to cancel order {{Order Number}},TASK
+Can we reschedule the timeline?,DELAY
+i dont know whag i have to do to see the termination penalty,OTHER
+I'll do that immediately.,APPROVAL
+i  dont know how to check the early exit penalty,OTHER
+Can we reschedule the timeline?,DELAY
+is it possible to cancel order {{Order Number}},TASK
+No problem at all.,APPROVAL
+I need assistance canceling purchase {{Order Number}},TASK
+asistance cancelling purchase {{Order Number}},TASK
+No problem at all.,APPROVAL
+can uhelp me cancelling purchase {{Order Number}},TASK
+"Sure thing, I'll review it.",APPROVAL
+No problem at all.,APPROVAL
+help canceling purchase {{Order Number}},TASK
+I don't know how I can check the withdrawal charge,OTHER
+what do i need to do to see the termination fee,OTHER
+see early exit penalty,OTHER
+Can we push this back a bit?,DELAY
+check termnation charge,OTHER
+I do not know how to check the withdrawal fees,OTHER
+I no longerr want purchase {{Order Number}},TASK
+I need more time for this. How about next week?,DELAY
+canceling purchase {{Order Number}},TASK
+I need assistance checking the early exit charges,OTHER
+problem with cancelling purchase {{Order Number}},TASK
+I am  trying to check the early exit fees,OTHER
+Let's delay this until tomorrow.,DELAY
+cancelling purchase {{Order Number}},TASK
+I need assistance cancelling purchase {{Order Number}},TASK
+I do not know how I can see the cancellation fees,OTHER
+Yeah absolutely.,APPROVAL
+i can no longer pay fororder {{Order Number}} cancel it,TASK
+I need more time for this. How about next week?,DELAY
+cance order {{Order Number}},TASK
+I need more time for this. How about next week?,DELAY
+I don't know how I can see the cancellation penalty,OTHER
+Can we reschedule the timeline?,DELAY
+I'll do that immediately.,APPROVAL
+can you help me cancelling order {{Order Number}}?,TASK
+I do not know how I can cancel purchase {{Order Number}},TASK
+Can we push this back a bit?,DELAY
+Can we reschedule the timeline?,DELAY
+how can I check the withdrawal penalty?,OTHER
+"I want to see the early exit charge, how can I do it?",OTHER
+what do I have to do to check the early exit fee ?,OTHER
+i need assistance seeing the early termination fees,OTHER
+"I want to see the early exit penalty, how can I do it?",OTHER
+i dont want order {{Order Number}},TASK
+Could we delay this?,DELAY
+I do not want purchase {{Order Number}},TASK
+I want assistance to check the termination fees,OTHER
+I can't get to this right now.,DELAY
+No problem at all.,APPROVAL
+"Okay, I can do that.",APPROVAL
+I need help seeing the bloody termination penalty,OTHER
+is it possible to see the withdrawal charges?,OTHER
+"I can't afford order {{Order Number}}, help me cancelling it",TASK
+how to cancel the purchase i made,TASK
+I have problems with canceling purchase {{Order Number}},TASK
+Consider it done.,APPROVAL
+I want help to see the termination charges,OTHER
+I'm going to need to postpone this.,DELAY
+I need more time for this. How about next week?,DELAY
+"I do not want this item, I try to cancel order {{Order Number}}",TASK
+where do i see the termination penalties,OTHER
+I want assistance to cancel order {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+Yeah absolutely.,APPROVAL
+need help seeing the fucking withdrawal charge,OTHER
+Could we delay this?,DELAY
+Let's move the deadline to Friday.,DELAY
+need to cancel purchase {{Order Number}},TASK
+I can no longer afford order {{Order Number}},TASK
+I'll take care of it.,APPROVAL
+order cancelation,TASK
+I try to check the early termination fees,OTHER
+want help to cancel order {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+Could we delay this?,DELAY
+I don't know how I can see the termination fee,OTHER
+No problem at all.,APPROVAL
+cancel order {{Order Number}},TASK
+Let's delay this until tomorrow.,DELAY
+i do not know how to check the withdrawal charge,OTHER
+"Yep, consider it submitted.",APPROVAL
+question about cancelling purchase {{Order Number}},TASK
+Can we push this back a bit?,DELAY
+want help to check the early termination fees,OTHER
+i do not knwo how to cancel order {{Order Number}},TASK
+help cancelling purchase {{Order Number}},TASK
+problems with cancelling order {{Order Number}},TASK
+i try to check the termination charges,OTHER
+Let's move the deadline to Friday.,DELAY
+I want assidtance to check the early exit penalty,OTHER
+I do not know what to do to check the cancellation charges,OTHER
+No problem at all.,APPROVAL
+Consider it done.,APPROVAL
+Let's move the deadline to Friday.,DELAY
+I need more time for this. How about next week?,DELAY
+Let's move the deadline to Friday.,DELAY
+can  uhelp me canceling order {{Order Number}},TASK
+help cancelling purchase {{Order Number}},TASK
+I need assistance with canceling purchase {{Order Number}},TASK
+Can we reschedule the timeline?,DELAY
+I'll take care of it.,APPROVAL
+how could I check the early exit penalties?,OTHER
+I need assistance checking the early termination charges,OTHER
+where can I cancel order {{Order Number}}?,TASK
+"Okay, I can do that.",APPROVAL
+i cannot find the early termination fees,OTHER
+what do I have to do to cancel purchase {{Order Number}}?,TASK
+how do I check the termination charge?,OTHER
+Yeah absolutely.,APPROVAL
+i need help with cancelling order {{Order Number}},TASK
+I have got to see the cancellation penalty,OTHER
+where do I check the cancellation penalties ?,OTHER
+how do i check the early exit charge,OTHER
+I'll take care of it.,APPROVAL
+Can we reschedule the timeline?,DELAY
+I'm going to need to postpone this.,DELAY
+can you help me cancelling order {{Order Number}}?,TASK
+Consider it done.,APPROVAL
+I'm going to need to postpone this.,DELAY
+Let's delay this until tomorrow.,DELAY
+I will get that handled right away.,APPROVAL
+"Okay, I can do that.",APPROVAL
+need assistance with canceling order {{Order Number}},TASK
+cancelling order,TASK
+"Alright, that works.",APPROVAL
+Can we push this back a bit?,DELAY
+I'm trying to cancel order {{Order Number}},TASK
+what do I need to do to cancel order {{Order Number}}?,TASK
+i need help to see the early termination penalty,OTHER
+i want assistance seeing the cancellation charge,OTHER
+I can't get to this right now.,DELAY
+Can we push this back a bit?,DELAY
+I'll take care of it.,APPROVAL
+I'm going to need to postpone this.,DELAY
+"I have to cancel purchase {{Order Number}}, can I get some help?",TASK
+i do not know how i can canmcel order {{Order Number}},TASK
+"Sure thing, I'll review it.",APPROVAL
+Can we reschedule the timeline?,DELAY
+i do not know how i can cancel purchase {{Order Number}},TASK
+i dont know how to cancel purchase {{Order Number}},TASK
+i dont know what to do to cancel purchase {{Order Number}},TASK
+i need assistance to see the early termination penalty,OTHER
+i need assistance checking the withdrawal charges,OTHER
+I don't know how to see the cancellation penalties,OTHER
+I need help checking the early exit charge,OTHER
+Could we delay this?,DELAY
+Consider it done.,APPROVAL
+what do I need to do to check the cancellation charge?,OTHER
+I need assistance canceling purchase {{Order Number}},TASK
+how can i ese the cancellation penalties,OTHER
+"Yep, consider it submitted.",APPROVAL
+I will get that handled right away.,APPROVAL
+I can't get to this right now.,DELAY
+I will get that handled right away.,APPROVAL
+I'm going to need to postpone this.,DELAY
+assistance with cancelling purchase {{Order Number}},TASK
+what do i needto do to see the early termination fee,OTHER
+what are the early exit penalties?,OTHER
+"Got it, I'm on it.",APPROVAL
+I need more time for this. How about next week?,DELAY
+assistance with cancelling pucrhase {{Order Number}},TASK
+can you help me cancelling purchase {{Order Number}}?,TASK
+"Yep, consider it submitted.",APPROVAL
+Let's delay this until tomorrow.,DELAY
+Let's move the deadline to Friday.,DELAY
+I can't get to this right now.,DELAY
+can I see the early termination fee?,OTHER
+I will get that handled right away.,APPROVAL
+wanna see the withdrawal charges how can i do it,OTHER
+Can we push this back a bit?,DELAY
+I need to see the withdrawal fees,OTHER
+wanna see the withdrawalcharge,OTHER
+where do i check the cancellation penalty,OTHER
+Consider it done.,APPROVAL
+I try to cancel purchase {{Order Number}},TASK
+I'll do that immediately.,APPROVAL
+I can't get to this right now.,DELAY
+"Okay, I can do that.",APPROVAL
+I need more time for this. How about next week?,DELAY
+Could we delay this?,DELAY
+can you help me to see the withdrawal fees?,OTHER
+is it possible to check the bloody early exit fee?,OTHER
+were can i cancel purchase {{Order Number}},TASK
+"Got it, I'm on it.",APPROVAL
+I need more time for this. How about next week?,DELAY
+I'll take care of it.,APPROVAL
+"Got it, I'm on it.",APPROVAL
+Let's move the deadline to Friday.,DELAY
+cancel order {{Order Number}},TASK
+"I want to check the early exit charges, how to do it?",OTHER
+"Okay, I can do that.",APPROVAL
+I need help canceling purchase {{Order Number}},TASK
+where can I see the cancellation charge?,OTHER
+I can't get to this right now.,DELAY
+i need help with canceling order {{Order Number}},TASK
+i need assistance checking the early termintaion fees,OTHER
+Can we reschedule the timeline?,DELAY
+Let's move the deadline to Friday.,DELAY
+I'll take care of it.,APPROVAL
+I have a problem with cancelling order {{Order Number}},TASK
+Could we delay this?,DELAY
+where could I cancel purchase {{Order Number}}?,TASK
+what is the fee for breaking the contract,OTHER
+I need more time for this. How about next week?,DELAY
+will you show me the termination charge?,OTHER
+I can't pay  for order {{Order Number}},TASK
+problems with cancelling order {{Order Number}},TASK
+"Alright, that works.",APPROVAL
+Can we reschedule the timeline?,DELAY
+canceling order,TASK
+where do I check the early termination charge?,OTHER
+I'll do that immediately.,APPROVAL
+I can no longer pay for purchase {{Order Number}},TASK
+I want help to cancel purchase {{Order Number}},TASK
+I have a problem with cancelling purchase {{Order Number}},TASK
+"Got it, I'm on it.",APPROVAL
+I don't know how to see the early exit charges,OTHER
+Can we reschedule the timeline?,DELAY
+"I don't want this product, cancel purchase {{Order Number}}",TASK
+Can we push this back a bit?,DELAY
+where can I see the withdrawal penalty?,OTHER
+No problem at all.,APPROVAL
+"Got it, I'm on it.",APPROVAL
+I can't get to this right now.,DELAY
+would you give me information about cancelling orders?,TASK
+Could we delay this?,DELAY
+Could we delay this?,DELAY
+I have to check the termination penalties,OTHER
+Could we delay this?,DELAY
+No problem at all.,APPROVAL
+Let's move the deadline to Friday.,DELAY
+cancelling purchase {{Order Number}},TASK
+I will get that handled right away.,APPROVAL
+"I doln't want order {{Order Number}}, can you cancel it?",TASK
+"Okay, I can do that.",APPROVAL
+can you help me to check the early exit fees?,OTHER
+Let's move the deadline to Friday.,DELAY
+check the withdrawal fees,OTHER
+I can't get to this right now.,DELAY
+"Okay, I can do that.",APPROVAL
+Can we reschedule the timeline?,DELAY
+"I can't afford order {{Order Number}}, I need help to cancel it",TASK
+Let's move the deadline to Friday.,DELAY
+I have to see the early termination penalty,OTHER
+is it possible to see the withdrawal penalties,OTHER
+"Sure thing, I'll review it.",APPROVAL
+Yeah absolutely.,APPROVAL
+I can't get to this right now.,DELAY
+assistance checking the goddamn termination penalties,OTHER
+i try to check the cancellation fee,OTHER
+No problem at all.,APPROVAL
+I don't know how I can see the early termination penalties,OTHER
+"I can no longer afford order {{Order Number}}, cancel it",TASK
+Can we reschedule the timeline?,DELAY
+i need assiostance cancelling order {{Order Number}},TASK
+Could we delay this?,DELAY
+Yeah absolutely.,APPROVAL
+can you help me cancel purchase {{Order Number}}?,TASK
+can you help me cancelling purchase {{Order Number}}?,TASK
+I will get that handled right away.,APPROVAL
+Can we reschedule the timeline?,DELAY
+assistance canceling the last order,TASK
+"Alright, that works.",APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+Yeah absolutely.,APPROVAL
+I need assistance cancelling purchase {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+Can we reschedule the timeline?,DELAY
+is it possible to see the cancellation fees?,OTHER
+"Got it, I'm on it.",APPROVAL
+I don't know how I can check the withdrawal penalties,OTHER
+I am trying to cancel purchase {{Order Number}},TASK
+"I ordered some products, how to cancel purchase {{Order Number}}?",TASK
+I don't know how I colud cancel order {{Order Number}},TASK
+Let's delay this until tomorrow.,DELAY
+I'm going to need to postpone this.,DELAY
+Let's delay this until tomorrow.,DELAY
+"Sure thing, I'll review it.",APPROVAL
+I don't know how I could check the early exit fees,OTHER
+can i check theearly exit penalty,OTHER
+can you help me to see the early termination charges?,OTHER
+Let's delay this until tomorrow.,DELAY
+I can't get to this right now.,DELAY
+I'll do that immediately.,APPROVAL
+I want help to see the cancellation penalty,OTHER
+"Okay, I can do that.",APPROVAL
+"I bought some item, cancel order {{Order Number}}",TASK
+"Alright, that works.",APPROVAL
+Let's delay this until tomorrow.,DELAY
+"Sure thing, I'll review it.",APPROVAL
+I need assistance to see the withdrawal fees,OTHER
+I can no longer afford order {{Order Number}},TASK
+Can we reschedule the timeline?,DELAY
+Let's delay this until tomorrow.,DELAY
+I'll take care of it.,APPROVAL
+"Got it, I'm on it.",APPROVAL
+cance order {{Order Number}},TASK
+I can't get to this right now.,DELAY
+Could we delay this?,DELAY
+Consider it done.,APPROVAL
+I can't get to this right now.,DELAY
+I will get that handled right away.,APPROVAL
+hw can i see the early termination fee,OTHER
+I want help cancelling purchase {{Order Number}},TASK
+I need more time for this. How about next week?,DELAY
+"Sure thing, I'll review it.",APPROVAL
+cance order {{Order Number}},TASK
+i dont know what to do to cancel order {{Order Number}},TASK
+"Okay, I can do that.",APPROVAL
+"Got it, I'm on it.",APPROVAL
+i can no longer pay for purchase {{Order Number}},TASK
+"I want to see the termination fee, help me",OTHER
+I need to check the withdrawal fee,OTHER
+what is the fee for cancelling the contract?,OTHER
+"I nede to see the early exit fees, how can I do it?",OTHER
+"Got it, I'm on it.",APPROVAL
+I do not know how to check the cancellation  penalties,OTHER
+have problems with canceling purchase {{Order Number}},TASK
+help me to check the early exit charges,OTHER
+is it possible to cancel purchase {{Order Number}}?,TASK
+Let's delay this until tomorrow.,DELAY
+Consider it done.,APPROVAL
+can you help me to cancel order {{Order Number}}?,TASK
+I can no longer afford order {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+I'm going to need to postpone this.,DELAY
+I don't know what to do to check the early exit fee,OTHER
+I'm going to need to postpone this.,DELAY
+Let's delay this until tomorrow.,DELAY
+I'll take care of it.,APPROVAL
+"Yep, consider it submitted.",APPROVAL
+"I want to see the cancellation penalty, help me",OTHER
+I want help cancelling purchase {{Order Number}},TASK
+I don't want purchase {{Order Number}},TASK
+I want help checking the withdrawal penalty,OTHER
+where to see the damn termination charges?,OTHER
+Can we reschedule the timeline?,DELAY
+canceling purchase {{Order Number}},TASK
+can i check hte early exit charges,OTHER
+camceling order {{Order Number}},TASK
+"Alright, that works.",APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+I can't get to this right now.,DELAY
+Let's delay this until tomorrow.,DELAY
+I don't know how I can see the early exit penalties,OTHER
+i cannot find the early termination chaarges,OTHER
+cancel purchase  {{Order Number}},TASK
+I need more time for this. How about next week?,DELAY
+I'm going to need to postpone this.,DELAY
+Let's delay this until tomorrow.,DELAY
+I'll take care of it.,APPROVAL
+help me seeing the withdrawal penalty,OTHER
+"Okay, I can do that.",APPROVAL
+check the cancellation penalties,OTHER
+i havegot to cancel purchase {{Order Number}},TASK
+can uhelp me cancelliung order {{Order Number}},TASK
+Could we delay this?,DELAY
+"I bought some articles, how to cancel order {{Order Number}}?",TASK
+No problem at all.,APPROVAL
+Can we reschedule the timeline?,DELAY
+Let's delay this until tomorrow.,DELAY
+I do not know how to cancel purchase {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+is it possible to cancel order {{Order Number}}?,TASK
+Yeah absolutely.,APPROVAL
+help to see the withdrawal fee,OTHER
+"Got it, I'm on it.",APPROVAL
+I can't get to this right now.,DELAY
+cancel purchase {{Order Number}},TASK
+I can't get to this right now.,DELAY
+Let's delay this until tomorrow.,DELAY
+"Yep, consider it submitted.",APPROVAL
+I need more time for this. How about next week?,DELAY
+I want assistance canceling purchase {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+can you help me cancelling oredr {{Order Number}}?,TASK
+i dont know what to do to cancel order {{Order Number}},TASK
+how do i cancel purchase {{Order Number}},TASK
+where could I cancel purchase {{Order Number}}?,TASK
+i dont know what to do tyo see the withdrawal fees,OTHER
+can you help me to see the early exit fees?,OTHER
+i need assistance to check the cancellation penalty,OTHER
+can uhelp me canceling purchase {{Order Number}},TASK
+could uhelp me cancelin order {{Order Number}},TASK
+"Sure thing, I'll review it.",APPROVAL
+"Yep, consider it submitted.",APPROVAL
+Can we reschedule the timeline?,DELAY
+assistance checking the early termination fees,OTHER
+"Got it, I'm on it.",APPROVAL
+need assistance checking the termiation fee,OTHER
+I nee assistance to cancel purchase {{Order Number}},TASK
+I am trying to see the early exit penalties,OTHER
+is it possible to see the witdrawal penalties,OTHER
+Can we push this back a bit?,DELAY
+can you help me to cancel purchase {{Order Number}}?,TASK
+Could we delay this?,DELAY
+I'll do that immediately.,APPROVAL
+I'm going to need to postpone this.,DELAY
+I'll do that immediately.,APPROVAL
+I need assistance to check the early termination fee,OTHER
+I need assistance to see the early termination fees,OTHER
+I'll do that immediately.,APPROVAL
+I need help checking the withdrawal fee,OTHER
+Could we delay this?,DELAY
+Consider it done.,APPROVAL
+I want help to see the cancellation charges,OTHER
+"I can't afford order {{Order Number}}, how can I cancel it?",TASK
+I don't know what to do to cancel purchase {{Order Number}},TASK
+i do not knwo how to cancel order {{Order Number}},TASK
+Let's delay this until tomorrow.,DELAY
+Let's delay this until tomorrow.,DELAY
+I do not want purchase {{Order Number}},TASK
+could you help me see the early termination charges?,OTHER
+help me canceling purchase {{Order Number}},TASK
+Let's delay this until tomorrow.,DELAY
+"Sure thing, I'll review it.",APPROVAL
+"Alright, that works.",APPROVAL
+i do not want purchase {{Order Number}},TASK
+Consider it done.,APPROVAL
+I'll take care of it.,APPROVAL
+canceling order {{Order Number}},TASK
+Can we reschedule the timeline?,DELAY
+I can't get to this right now.,DELAY
+i need help seeing the canclelation charge,OTHER
+I cannot afford purchase {{Order Number}},TASK
+Could we delay this?,DELAY
+I'm going to need to postpone this.,DELAY
+I will get that handled right away.,APPROVAL
+Let's delay this until tomorrow.,DELAY
+No problem at all.,APPROVAL
+could you help me cancel purchase {{Order Number}}?,TASK
+i want assistance seeing the early exit charges,OTHER
+"Sure thing, I'll review it.",APPROVAL
+I want assistance seeing the early termination fee,OTHER
+"Alright, that works.",APPROVAL
+Let's delay this until tomorrow.,DELAY
+I am trying to check the cancellation charges,OTHER
+Let's move the deadline to Friday.,DELAY
+can youhelp me to check the cancellation fee?,OTHER
+I need assistance to see the early termination charges,OTHER
+"I want to see the cancellation charges, how do I do it?",OTHER
+hwat do I have to do to see the early termination charges?,OTHER
+I need more time for this. How about next week?,DELAY
+i want assistance to check the termination penalty,OTHER
+Consider it done.,APPROVAL
+can ya help me cancel order {{Order Number}},TASK
+Could we delay this?,DELAY
+"I can't afford my last item, cancel purchase {{Order Number}}",TASK
+where do I cancel purchase {{Order Number}}?,TASK
+No problem at all.,APPROVAL
+I have a question about canceling purchase {{Order Number}},TASK
+iwant assistance canceling order {{Order Number}},TASK
+I need help canceling order {{Order Number}},TASK
+I need more time for this. How about next week?,DELAY
+I want assistance checking the early termination penalty,OTHER
+"Got it, I'm on it.",APPROVAL
+I'll take care of it.,APPROVAL
+Can we push this back a bit?,DELAY
+No problem at all.,APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+Could we delay this?,DELAY
+I can't get to this right now.,DELAY
+assistance with canceling purchase {{Order Number}},TASK
+"Sure thing, I'll review it.",APPROVAL
+I can no longer pay for order {{Order Number}},TASK
+"Yep, consider it submitted.",APPROVAL
+I'm going to need to postpone this.,DELAY
+"I can't pay for this item, cancel order {{Order Number}}",TASK
+I need more time for this. How about next week?,DELAY
+"Alright, that works.",APPROVAL
+I'm going to need to postpone this.,DELAY
+Consider it done.,APPROVAL
+want helpp checking the termination penalties,OTHER
+Yeah absolutely.,APPROVAL
+i need assistance cancelling purchase {{Order Number}},TASK
+iwant assistance canceling order {{Order Number}},TASK
+can uhelp me seeing the withdrawal charge,OTHER
+i do not know what to do to check the termination penalty,OTHER
+I'm going to need to postpone this.,DELAY
+"I have got to see the cancellation penalty, how can I do it?",OTHER
+I will get that handled right away.,APPROVAL
+assistance with cancelling pucrhase {{Order Number}},TASK
+"I bought some item, cancel order {{Order Number}}",TASK
+I need to cancel purchase {{Order Number}},TASK
+help me to cancel purchase {{Order Number}},TASK
+assistance to cancel order {{Order Number}},TASK
+Consider it done.,APPROVAL
+how to see the withdrawal penalty?,OTHER
+I need help cacneling order {{Order Number}},TASK
+I want assistance cancelling order {{Order Number}},TASK
+"Okay, I can do that.",APPROVAL
+I don't know how I can check the cancellation charge,OTHER
+"I can't ifnd the bloody termination charge, I need help",OTHER
+help seeing the termination charges,OTHER
+"Alright, that works.",APPROVAL
+assistnace cancelling order {{Order Number}},TASK
+Let's delay this until tomorrow.,DELAY
+I try to cancel purchase {{Order Number}},TASK
+I need more time for this. How about next week?,DELAY
+can i see the cancellation fees,OTHER
+I can't get to this right now.,DELAY
+help cancelling order {{Order Number}},TASK
+I will get that handled right away.,APPROVAL
+assistance checking the withdrawal penalty,OTHER
+want assistance cancelling order {{Order Number}},TASK
+ened assistance to see the termination penalties,OTHER
+Consider it done.,APPROVAL
+I'm going to need to postpone this.,DELAY
+have a problem with canceling order {{Order Number}},TASK
+could you help me cancel purchase {{Order Number}}?,TASK
+i need help with cancelliung order {{Order Number}},TASK
+Could we delay this?,DELAY
+No problem at all.,APPROVAL
+"I don't want this item, cancel order {{Order Number}}",TASK
+how to see the early termination penalties?,OTHER
+"Yep, consider it submitted.",APPROVAL
+Consider it done.,APPROVAL
+I need more time for this. How about next week?,DELAY
+question about canceling order {{Order Number}},TASK
+I no longer want purchase {{Order Number}},TASK
+Could we delay this?,DELAY
+Let's delay this until tomorrow.,DELAY
+Consider it done.,APPROVAL
+I can't get to this right now.,DELAY
+I cannot afford order {{Order Number}},TASK
+Let's delay this until tomorrow.,DELAY
+Could we delay this?,DELAY
+I do not know how to see the early termination charge,OTHER
+need help cancelling purchase {{Order Number}},TASK
+"Okay, I can do that.",APPROVAL
+help me see the early termination fees,OTHER
+question about canceling purchase {{Order Number}},TASK
+I will get that handled right away.,APPROVAL
+I don't know how to check the early termination penalty,OTHER
+help me cancel purchase {{Order Number}},TASK
+is it possible to check the cancellation penalty?,OTHER
+want asistance canceling order {{Order Number}},TASK
+I have problems with cancelling purchase {{Order Number}},TASK
+I do not know how to see the early termination penalty,OTHER
+I'll do that immediately.,APPROVAL
+I am trying to check the withdrawal charge,OTHER
+I have got to cancel purchase {{Order Number}},TASK
+I'll do that immediately.,APPROVAL
+i want assistance checking the termination penalty,OTHER
+I can't get to this right now.,DELAY
+cance order {{Order Number}},TASK
+I need to see the cancellation fees,OTHER
+"Sure thing, I'll review it.",APPROVAL
+how do i see the termination penalty,OTHER
+"Alright, that works.",APPROVAL
+No problem at all.,APPROVAL
+I am trying to check the damn withdrawal penalty,OTHER
+i need help with canceling order {{Order Number}},TASK
+i dont know how to cancel order {{Order Number}},TASK
+Can we push this back a bit?,DELAY
+is it possible to check the withdrawal penalty?,OTHER
+help me to cancel order  {{Order Number}},TASK
+Could we delay this?,DELAY
+"Okay, I can do that.",APPROVAL
+I can't get to this right now.,DELAY
+Consider it done.,APPROVAL
+I don't know how to check the damn termination penalty,OTHER
+Can we reschedule the timeline?,DELAY
+Could we delay this?,DELAY
+will you show me the early exit charges?,OTHER
+assistance to cancel purchase {{Order Number}},TASK
+I will get that handled right away.,APPROVAL
+Let's move the deadline to Friday.,DELAY
+how do I cancel purchae {{Order Number}}?,TASK
+help with canceling purchase {{Order Number}},TASK
+Yeah absolutely.,APPROVAL
+help canceling purchase {{Order Number}},TASK
+"Alright, that works.",APPROVAL
+I want assistance to check the early exit penalty,OTHER
+I can't pay for purchase {{Order Number}},TASK
+"Yep, consider it submitted.",APPROVAL
+i obught some item help me canceling order {{Order Number}},TASK
+I'll do that immediately.,APPROVAL
+Consider it done.,APPROVAL
+Can we reschedule the timeline?,DELAY
+want help seeing thecancellation fees,OTHER
+I'll take care of it.,APPROVAL
+Could we delay this?,DELAY
+I can't afford purchase {{Order Number}},TASK
+have problems with canceling purchase {{Order Number}},TASK
+I'm trying to cancel order {{Order Number}},TASK
+I'm trying to see the early exit fers,OTHER
+Let's move the deadline to Friday.,DELAY
+I'll do that immediately.,APPROVAL
+I can no longer pay for purchase {{Order Number}},TASK
+No problem at all.,APPROVAL
+i can no longer afford purchase {{Order Number}},TASK
+i try to check the termination epnalties,OTHER
+Consider it done.,APPROVAL
+what are the withdrawal charged?,OTHER
+I do not know how I can cancel purchase {{Order Number}},TASK
+can ushow me hte cancellation fees,OTHER
+Can we reschedule the timeline?,DELAY
+I need more time for this. How about next week?,DELAY
+need assistance witgh cancelling order {{Order Number}},TASK
+I can't find the cancellation charges,OTHER
+how could I cancel purchase {{Order Number}}?,TASK
+"Sure thing, I'll review it.",APPROVAL
+I'm going to need to postpone this.,DELAY
+I'll take care of it.,APPROVAL
+i want help canceling order {{Order Number}},TASK
+what do I have to do to cancel purchase {{Order Number}}?,TASK
+question about canceling a bloody purchase,TASK
+help me canceling purchase {{Order Number}},TASK
+need help canceling purchase {{Order Number}},TASK
+problem with cancelling purchase {{Order Number}},TASK
+I will get that handled right away.,APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+I can't get to this right now.,DELAY
+"Alright, that works.",APPROVAL
+help seeing the withdrawal fee,OTHER
+i want help to check the early exit penalties,OTHER
+I need help seeing the termination fees,OTHER
+"I have to see the early exit charge, how do I do it?",OTHER
+Yeah absolutely.,APPROVAL
+"Alright, that works.",APPROVAL
+I can't get to this right now.,DELAY
+early termination penalties,OTHER
+Consider it done.,APPROVAL
+Yeah absolutely.,APPROVAL
+I'm going to need to postpone this.,DELAY
+where do I check the early exit fee?,OTHER
+"Alright, that works.",APPROVAL
+"I can't pay for purchase {{Order Number}}, how can I cancel it?",TASK
+want assistance checking the temrination charge,OTHER
+"I cannot afford my last item, how can I cancel the order?",TASK
+help me canceling purchase {{Order Number}},TASK
+Could we delay this?,DELAY
+"Okay, I can do that.",APPROVAL
+"I need to see the early termination charges, how to do it?",OTHER
+I don't know how to see the withdrawal charge,OTHER
+I do not know what to do to see the withdrawal fee,OTHER
+see the early termination charge,OTHER
+Can we reschedule the timeline?,DELAY
+ohw to cancel order {{Order Number}},TASK
+I'm going to need to postpone this.,DELAY
+can ya help me cancel purchase {{Order Number}},TASK
+I'm trying to see the early exit fees,OTHER
+I can't get to this right now.,DELAY
+Can we reschedule the timeline?,DELAY
+can ya help me see the early termination fee,OTHER
+where to see the early termination fees?,OTHER
+Could we delay this?,DELAY
+I need assistance cancelling purchase {{Order Number}},TASK
+I cannot afford order {{Order Number}},TASK
+"Okay, I can do that.",APPROVAL
+i need help cancelling puchase {{Order Number}},TASK
+Consider it done.,APPROVAL
+Let's move the deadline to Friday.,DELAY
+i want help canceling order {{Order Number}},TASK
+I need more time for this. How about next week?,DELAY
+help me to check the early exit few,OTHER
+"I do not want this item, cancel order {{Order Number}}",TASK
+"Alright, that works.",APPROVAL
+"Alright, that works.",APPROVAL
+I need more time for this. How about next week?,DELAY
+I'll take care of it.,APPROVAL
+I don't know how I could check the early termination charges,OTHER
+I want assistance to see the early termination fees,OTHER
+I'll take care of it.,APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+I will get that handled right away.,APPROVAL
+could you help me cancel purchase {{Order Number}}?,TASK
+i need help cancelling purchase {{Order Number}},TASK
+"Alright, that works.",APPROVAL
+"Got it, I'm on it.",APPROVAL
+"Got it, I'm on it.",APPROVAL
+need assistance cancelling purchase {{Order Number}},TASK
+i dont know how i can check the cancellation fee,OTHER
+what do i have to do to cancel purchase {{Order Number}},TASK
+I'll do that immediately.,APPROVAL
+I'm going to need to postpone this.,DELAY
+"Alright, that works.",APPROVAL
+Let's delay this until tomorrow.,DELAY
+Yeah absolutely.,APPROVAL
+Can we reschedule the timeline?,DELAY
+I have to see the withdrawal efe,OTHER
+ened help with cancelling purchase {{Order Number}},TASK
+I don't know how I could see the early termination penalties,OTHER
+I do not know how I can see the early exit fee,OTHER
+Can we push this back a bit?,DELAY
+"Okay, I can do that.",APPROVAL
+Could we delay this?,DELAY
+Let's move the deadline to Friday.,DELAY
+I'll take care of it.,APPROVAL
+canuhelp me to see the cancellation penalty,OTHER
+is it possible to cancel purchase {{Order Number}},TASK
+I can't get to this right now.,DELAY
+I need help seeing the termination charges,OTHER
+what do I have to do to cancel purchase {{Order Number}}?,TASK
+"Sure thing, I'll review it.",APPROVAL
+help with canceling purchase {{Order Number}},TASK
+is it possible to see the early exit penalties,OTHER
+Let's move the deadline to Friday.,DELAY
+I'm trying to see the early termination charge,OTHER
+"Yep, consider it submitted.",APPROVAL
+help checking the early exit charges,OTHER
+"Okay, I can do that.",APPROVAL
+I can't get to this right now.,DELAY
+"Yep, consider it submitted.",APPROVAL
+i need help canceling purchase {{Order Number}},TASK
+Can we reschedule the timeline?,DELAY
+need assistance to cancel order {{Order Number}},TASK
+Let's delay this until tomorrow.,DELAY
+I don't know how to check the early termination charge,OTHER
+"I want to see the withdrawal penalties, I need assistance",OTHER
+"Yep, consider it submitted.",APPROVAL
+I can't get to this right now.,DELAY
+I need assistance to cancel purchase {{Order Number}},TASK
+"Got it, I'm on it.",APPROVAL
+i try to check the early exit penalties,OTHER
+Consider it done.,APPROVAL
+i dont know how to cancel purchase {{Order Number}},TASK
+problems with canceling purchase {{Order Number}},TASK
+"Okay, I can do that.",APPROVAL
+Let's move the deadline to Friday.,DELAY
+I can't afford order {{Order Number}},TASK
+have problems with canceling order {{Order Number}},TASK
+i want help cancelling purchase {{Order Number}},TASK
+No problem at all.,APPROVAL
+Could we delay this?,DELAY
+Consider it done.,APPROVAL
+i want assistance tocancel order {{Order Number}},TASK
+I can't get to this right now.,DELAY
+I'll take care of it.,APPROVAL
+is it possible to cancel purchase {{Order Number}}?,TASK
+where can I check the damn withdrawal charges?,OTHER
+"Yep, consider it submitted.",APPROVAL
+I need help canceling purchase {{Order Number}},TASK
+Could we delay this?,DELAY
+can uhelp me seeing the termination fee,OTHER
+I'll take care of it.,APPROVAL
+i want assistance to chexk the early exit penalties,OTHER
+i dont knwo how i can cancel purchase {{Order Number}},TASK
+"I can't find the withdrawal penalty, I need help",OTHER
+I'll take care of it.,APPROVAL
+I'll take care of it.,APPROVAL
+"Yep, consider it submitted.",APPROVAL
+I need more time for this. How about next week?,DELAY
+I need to check the withdrawal charge,OTHER
+I need more time for this. How about next week?,DELAY
+I'll do that immediately.,APPROVAL
+I will get that handled right away.,APPROVAL
+I need more time for this. How about next week?,DELAY
+Can we reschedule the timeline?,DELAY
+i dont know how i can check the cancellation penalty,OTHER
+Consider it done.,APPROVAL
+Let's delay this until tomorrow.,DELAY
+want assistance canceling purchase {{Order Number}},TASK
+are there early termination penalties,OTHER
+I need more time for this. How about next week?,DELAY
+how can I check the early termination penalties?,OTHER
+I need to see the early exit penalties,OTHER
+"I have to check the withdrawal charge, how can I do it?",OTHER
+what are the fees for breaking the contract?,OTHER
+I can't get to this right now.,DELAY
+"Alright, that works.",APPROVAL
+check withdrawal charge,OTHER
+I don't know how I can cancel purchase {{Order Number}},TASK
+can uhelp me to see the withdrawal fee,OTHER
+i do not know how to cancel order {{Order Number}},TASK
+seeing termination penalties,OTHER
+is it possible to see the cancellation charges?,OTHER
+I'll take care of it.,APPROVAL
+need help to check the early exit charges,OTHER
+I want assistance canceling purchase {{Order Number}},TASK
+I can no longer afford purchase {{Order Number}},TASK
+I need help seeing the cancellation fee,OTHER
+I need more time for this. How about next week?,DELAY
+No problem at all.,APPROVAL
+Can we push this back a bit?,DELAY
+Consider it done.,APPROVAL
+I have got to see the early exit penalties,OTHER
+are there cancellation penalties,OTHER
+i have a question about cancelling oorder {{Order Number}},TASK
+problems with cancelling order {{Order Number}},TASK
+Can we reschedule the timeline?,DELAY
+I can't get to this right now.,DELAY
+I can no longer pay for purchase {{Order Number}},TASK
+help to cancel purchase {{Order Number}},TASK
+Consider it done.,APPROVAL
+assistance to check the cancellation fees,OTHER
+Let's move the deadline to Friday.,DELAY
+is it possible to check the early termination charges,OTHER
+"Alright, that works.",APPROVAL
+"Alright, that works.",APPROVAL
+help to cancel purchase {{Order Number}},TASK
+want assistance to checkthe termination penalty,OTHER
+could uhelp me check the cancellation penalty,OTHER
+Yeah absolutely.,APPROVAL
+Let's move the deadline to Friday.,DELAY
+No problem at all.,APPROVAL
+"Okay, I can do that.",APPROVAL
+I do not know what to do tro cancel order {{Order Number}},TASK
+I'll do that immediately.,APPROVAL
+Could we delay this?,DELAY
+"Got it, I'm on it.",APPROVAL
+I can't get to this right now.,DELAY
+Could we delay this?,DELAY
+"Sure thing, I'll review it.",APPROVAL
+"Got it, I'm on it.",APPROVAL
+what do i need to do to cancel order {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+help to see the early exit  penalty,OTHER
+I need more time for this. How about next week?,DELAY
+No problem at all.,APPROVAL
+canmcel order {{Order Number}},TASK
+Consider it done.,APPROVAL
+I want assistance checking the early termination fees,OTHER
+could you help me check the termination penalty?,OTHER
+where can i cancel purchase {{Order Number}},TASK
+i do not know how i could casncel order {{Order Number}},TASK
+i do not know how i can checkj the termination penalties,OTHER
+icannot afford order {{Order Number}} could i cancel it,TASK
+Yeah absolutely.,APPROVAL
+I have a question about canceling order {{Order Number}},TASK
+i want help cancelling order {{Order Number}},TASK
+I want assistance checking the early termination fee,OTHER
+I'll take care of it.,APPROVAL
+"I can't afford order {{Order Number}}, could you cancel it?",TASK
+Let's move the deadline to Friday.,DELAY
+could you help me see the withdrawal charges?,OTHER
+I'll do that immediately.,APPROVAL
+how do i see the withdrawal fees,OTHER
+i dont want ordr {{Order Number}} could uhelp me cancel it,TASK
+Could we delay this?,DELAY
+can I see the withdrawal charges?,OTHER
+Let's delay this until tomorrow.,DELAY
+have a problem with canceling order {{Order Number}},TASK
+would it be possible to see the early exit penalty?,OTHER
+Can we reschedule the timeline?,DELAY
+I want assistance cancelling purchase {{Order Number}},TASK
+"Sure thing, I'll review it.",APPROVAL
+can  uhelp me canceling order {{Order Number}},TASK
+"Got it, I'm on it.",APPROVAL
+withdrawal hcarge,OTHER
+i do not know how to cancel order {{Order Number}},TASK
+"Okay, I can do that.",APPROVAL
+I'll take care of it.,APPROVAL
+camceling order {{Order Number}},TASK
+i purchased some fucking item cancel order {{Order Number}},TASK
+where do i cancel purchase {{Order Number}},TASK
+i do not know what i have to do to check the cancellation fe,OTHER
+is it possible to check the early termination charges?,OTHER
+Could we delay this?,DELAY
+"Sure thing, I'll review it.",APPROVAL
+Can we push this back a bit?,DELAY
+Can we reschedule the timeline?,DELAY
+help with cancelling order {{Order Number}},TASK
+Let's delay this until tomorrow.,DELAY
+can you help me check the early exit penalties?,OTHER
+"Okay, I can do that.",APPROVAL
+I would like to see the termination fee,OTHER
+I need help cancelling order {{Order Number}},TASK
+i dont know how to cncel purchase {{Order Number}},TASK
+Yeah absolutely.,APPROVAL
+can I see the early exit charge?,OTHER
+I will get that handled right away.,APPROVAL
+I do not know how I can see the termination fee,OTHER
+Let's move the deadline to Friday.,DELAY
+"Yep, consider it submitted.",APPROVAL
+I'll take care of it.,APPROVAL
+check the goddamn early exit charges,OTHER
+i dont want purchase {{Order Number}},TASK
+canceling purechase {{Order Number}},TASK
+I can't get to this right now.,DELAY
+Yeah absolutely.,APPROVAL
+i have to cancel purchase {{Order Number}},TASK
+i dont know what i need to do to see the withdrawal fee,OTHER
+"I cannot find the termination fees, I need assistance",OTHER
+"Yep, consider it submitted.",APPROVAL
+Consider it done.,APPROVAL
+Let's delay this until tomorrow.,DELAY
+Let's move the deadline to Friday.,DELAY
+I need help to check the early termination fee,OTHER
+"Yep, consider it submitted.",APPROVAL
+No problem at all.,APPROVAL
+I need more time for this. How about next week?,DELAY
+how can I check the early exit fees?,OTHER
+"Got it, I'm on it.",APPROVAL
+I need help cancelling purchase {{Order Number}},TASK
+want assistance to cancel order {{Order Number}},TASK
+can ushow me the early exit charge,OTHER
+"Okay, I can do that.",APPROVAL
+Let's delay this until tomorrow.,DELAY
+how can I checkthe cancellation charges?,OTHER
+I need more time for this. How about next week?,DELAY
+Can we push this back a bit?,DELAY
+i need help seeing the cancellation charges,OTHER
+have problems wth cancelling order {{Order Number}},TASK
+Can we reschedule the timeline?,DELAY
+i cannot find the withdrawal prnalties,OTHER
+"I want to see the withdrawal fee, can I get some help?",OTHER
+need assistance to see the withdrawal fee,OTHER
+Consider it done.,APPROVAL
+have problems with canceling order  {{Order Number}},TASK
+"Got it, I'm on it.",APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+I'll take care of it.,APPROVAL
+"Got it, I'm on it.",APPROVAL
+I'll take care of it.,APPROVAL
+Can we reschedule the timeline?,DELAY
+assistance checking the early exit fee,OTHER
+I do not know how I can cancel purchase {{Order Number}},TASK
+i want assistance to cancel order {{Order Number}},TASK
+I have to check the termination fees,OTHER
+I can't find the  termination charge,OTHER
+what do I have to do to check the cancellation charges?,OTHER
+I am trying to see the early exit fees,OTHER
+i don want order {{Order Number}} I'd like to cancel it,TASK
+"Yep, consider it submitted.",APPROVAL
+I need help to cancel purchase {{Order Number}},TASK
+"I have ordered some item, cancel purchase {{Order Number}}",TASK
+"Okay, I can do that.",APPROVAL
+Can we reschedule the timeline?,DELAY
+Consider it done.,APPROVAL
+I'll do that immediately.,APPROVAL
+Can we push this back a bit?,DELAY
+I don't know how to see the withdrawal fees,OTHER
+Yeah absolutely.,APPROVAL
+want help cancelling purchase {{Order Number}},TASK
+No problem at all.,APPROVAL
+help to see the early exit fee,OTHER
+I have a probllem with canceling order {{Order Number}},TASK
+i need help canceling order {{Order Number}},TASK
+No problem at all.,APPROVAL
+I will get that handled right away.,APPROVAL
+I have to see the early exit fee,OTHER
+I want help to cancle purchase {{Order Number}},TASK
+assistance to check the termination fee,OTHER
+how can i see the early exit charge,OTHER
+I need assistancde cancelling order {{Order Number}},TASK
+"I no longer want order {{Order Number}}, how do I cancel it?",TASK
+"Sure thing, I'll review it.",APPROVAL
+"Got it, I'm on it.",APPROVAL
+Could we delay this?,DELAY
+i want assistance cancelling order {{Order Number}},TASK
+I'm going to need to postpone this.,DELAY
+I can't get to this right now.,DELAY
+Could we delay this?,DELAY
+"Sure thing, I'll review it.",APPROVAL
+Can we push this back a bit?,DELAY
+Could we delay this?,DELAY
+how can i see the early termination penalties,OTHER
+Consider it done.,APPROVAL
+I'll take care of it.,APPROVAL
+I don't know how I can see the cancellation fee,OTHER
+i cannot find anything about the withdrawal fees,OTHER
+I can't get to this right now.,DELAY
+I'll do that immediately.,APPROVAL
+can you help me check the termination charge?,OTHER
+I'm going to need to postpone this.,DELAY
+assistance to check the early exit fees,OTHER
+I need more time for this. How about next week?,DELAY
+I need help cancelnig purchase {{Order Number}},TASK
+I can't get to this right now.,DELAY
+ned help to see the early termination penalties,OTHER
+could ya help me see the goddamn cancellation charge,OTHER
+i need help with canceling orer {{Order Number}},TASK
+is it possible to se the cancellation fee?,OTHER
+i want help to cancel purchase {{Order Number}},TASK
+I'm going to need to postpone this.,DELAY
+i do not know how to cancel order {{Order Number}},TASK
+where to see the withdrawal charge,OTHER
+I don't want purchase {{Order Number}},TASK
+I need assistance cancelling order {{Order Number}},TASK
+I am trying to cancel purchase {{Order Number}},TASK
+help to check the early exit fee,OTHER
+I'll take care of it.,APPROVAL
+I need help checking the early termination fees,OTHER
+"Sure thing, I'll review it.",APPROVAL
+Can we reschedule the timeline?,DELAY
+help with cancelling purchase {{Order Number}},TASK
+I need help cancelling purchase {{Order Number}},TASK
+can ya help me seeing the terminatio penalties,OTHER
+I need assistance canceling purchase {{Order Number}},TASK
+could you help me to see the early exit fees?,OTHER
+I'm going to need to postpone this.,DELAY
+Consider it done.,APPROVAL
+can ya help me seeing the bloody early exit fee,OTHER
+"I want to check the early exit fee, could you help me?",OTHER
+is it possible to cancel purchase {{Order Number}}?,TASK
+i need help canceling order {{Order Number}},TASK
+"Alright, that works.",APPROVAL
+i no longer want order {{Order Number}},TASK
+"I cannot afford order {{Order Number}}, I need help canceling it",TASK
+I will get that handled right away.,APPROVAL
+"Got it, I'm on it.",APPROVAL
+"I bought some bloody articles, cancel order {{Order Number}}",TASK
+is  it possible to see the early termination penalty,OTHER
+i bought somegoddamn item how do i cancel order {{Order Number}},TASK
+I'm going to need to postpone this.,DELAY
+Let's move the deadline to Friday.,DELAY
+"I can't pay for this item, can I cancel order {{Order Number}}?",TASK
+I do not know what to do to see the cancellation charges,OTHER
+"Alright, that works.",APPROVAL
+Could we delay this?,DELAY
+I'll take care of it.,APPROVAL
+Can we push this back a bit?,DELAY
+Let's move the deadline to Friday.,DELAY
+I want assistance seeing the bloody cancellation fee,OTHER
+I'm going to need to postpone this.,DELAY
+Can we reschedule the timeline?,DELAY
+Let's move the deadline to Friday.,DELAY
+I do not know how to check the early termination penalties,OTHER
+question about canceling order {{Order Number}},TASK
+Let's delay this until tomorrow.,DELAY
+"Got it, I'm on it.",APPROVAL
+want assistance checking the cancellation fees,OTHER
+i want assistance tocancel order {{Order Number}},TASK
+I need more time for this. How about next week?,DELAY
+I would like to see the termination charges,OTHER
+"Alright, that works.",APPROVAL
+I can't get to this right now.,DELAY
+I want help canceling purchase {{Order Number}},TASK
+i do not know what to do to cancel purchase {{Order Number}},TASK
+where to see the withdrawal fee?,OTHER
+Let's move the deadline to Friday.,DELAY
+I can't afford order {{Order Number}},TASK
+I don't know how to cancel purchase {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+Can we push this back a bit?,DELAY
+"Okay, I can do that.",APPROVAL
+I need more time for this. How about next week?,DELAY
+"Alright, that works.",APPROVAL
+I'm going to need to postpone this.,DELAY
+Could we delay this?,DELAY
+I am trying to check the fucking early exit charge,OTHER
+"Okay, I can do that.",APPROVAL
+Let's move the deadline to Friday.,DELAY
+I need more time for this. How about next week?,DELAY
+"Alright, that works.",APPROVAL
+I don't know how to check the early termination penalties,OTHER
+canceling order {{Order Number}},TASK
+I'm going to need to postpone this.,DELAY
+need help to cancel purchase {{Order Number}},TASK
+"Got it, I'm on it.",APPROVAL
+i dont know how to see the early termination penalty,OTHER
+Let's move the deadline to Friday.,DELAY
+i want assistance seeing the withdrawal penalties,OTHER
+"Got it, I'm on it.",APPROVAL
+can you help me check the cancellation charges?,OTHER
+Let's move the deadline to Friday.,DELAY
+I'll do that immediately.,APPROVAL
+i need assistance canceling order {{Order Number}},TASK
+I will get that handled right away.,APPROVAL
+I can't get to this right now.,DELAY
+help to check the early termination charge,OTHER
+help  with cancelling order {{Order Number}},TASK
+I'm going to need to postpone this.,DELAY
+No problem at all.,APPROVAL
+"Got it, I'm on it.",APPROVAL
+need assistance seeingg the termination charges,OTHER
+I have problems with cancelling order {{Order Number}},TASK
+Yeah absolutely.,APPROVAL
+Can we reschedule the timeline?,DELAY
+I'm going to need to postpone this.,DELAY
+Could we delay this?,DELAY
+I'm going to need to postpone this.,DELAY
+"Okay, I can do that.",APPROVAL
+can you help me checking the early exit fees?,OTHER
+"I cannot find the termination penalties, I need assistance",OTHER
+I'll take care of it.,APPROVAL
+Can we reschedule the timeline?,DELAY
+i do not know what to do to check the cancellation fees,OTHER
+I can't get to this right now.,DELAY
+Let's delay this until tomorrow.,DELAY
+Could we delay this?,DELAY
+i dont want order {{Order Number}},TASK
+I want assistance to check the early exit penalties,OTHER
+I want help seeing the cancellation charge,OTHER
+"I can't afford order {{Order Number}}, help me cancelling it",TASK
+want help seeing the early termination fee,OTHER
+problem with cancelling order {{Order Number}},TASK
+what do I have to do to see the cancellation charges?,OTHER
+could you help me cancelling order {{Order Number}} ?,TASK
+where to see the cancellation fee,OTHER
+Let's move the deadline to Friday.,DELAY
+Can we push this back a bit?,DELAY
+Can we reschedule the timeline?,DELAY
+I can't get to this right now.,DELAY
+I can't get to this right now.,DELAY
+"I purchased some articles, cancel order {{Order Number}}",TASK
+I will get that handled right away.,APPROVAL
+can ya help me checking the cancellation charges,OTHER
+have a question about canceling order {{Order Number}},TASK
+"Alright, that works.",APPROVAL
+Let's move the deadline to Friday.,DELAY
+can you help me check the termination penalty?,OTHER
+is it possible to check the withdrawal charge?,OTHER
+problems with cancelling order {{Order Number}},TASK
+I have got to check the withdrawal charge,OTHER
+I can't get to this right now.,DELAY
+I need more time for this. How about next week?,DELAY
+I will get that handled right away.,APPROVAL
+i need help with cancelling order {{Order Number}},TASK
+I'll take care of it.,APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+can you help me cancel purchase {{Order Number}}?,TASK
+I will get that handled right away.,APPROVAL
+I will get that handled right away.,APPROVAL
+"Yep, consider it submitted.",APPROVAL
+I'm going to need to postpone this.,DELAY
+can i see the cancellation penatlies,OTHER
+Could we delay this?,DELAY
+I will get that handled right away.,APPROVAL
+Yeah absolutely.,APPROVAL
+Can we reschedule the timeline?,DELAY
+I can no longer afford purchase {{Order Number}},TASK
+cancelling order {{Order Number}},TASK
+i have a provlem with cancelling order {{Order Number}},TASK
+Let's delay this until tomorrow.,DELAY
+i need assistance canceling roder {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+Consider it done.,APPROVAL
+"Okay, I can do that.",APPROVAL
+I'm going to need to postpone this.,DELAY
+Can we push this back a bit?,DELAY
+I'll take care of it.,APPROVAL
+assistance to cancel purchase {{Order Number}},TASK
+Can we push this back a bit?,DELAY
+I'll do that immediately.,APPROVAL
+Yeah absolutely.,APPROVAL
+assistance to cancel purchased {{Order Number}},TASK
+how can I check the termination charge?,OTHER
+i want assistance canceling order {{Order Number}},TASK
+No problem at all.,APPROVAL
+"Yep, consider it submitted.",APPROVAL
+I need more time for this. How about next week?,DELAY
+"Alright, that works.",APPROVAL
+I'm going to need to postpone this.,DELAY
+"Yep, consider it submitted.",APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+cancelling order {{Order Number}},TASK
+Could we delay this?,DELAY
+No problem at all.,APPROVAL
+Could we delay this?,DELAY
+Consider it done.,APPROVAL
+I'll take care of it.,APPROVAL
+Can we reschedule the timeline?,DELAY
+help me cancel purchase {{Order Number}},TASK
+i need help with canceling purchase {{Order Number}},TASK
+I'll take care of it.,APPROVAL
+can you help me to see the cancellation penalty?,OTHER
+I am trying to cancel purchase {{Order Number}},TASK
+I can no longer afford purchase {{Order Number}},TASK
+I want assistance cancelling purchase {{Order Number}},TASK
+can you help me to cancel purchase {{Order Number}}?,TASK
+I'm going to need to postpone this.,DELAY
+I need assistance to check the early exit penalty,OTHER
+Can we reschedule the timeline?,DELAY
+Consider it done.,APPROVAL
+show cancellation penalty,OTHER
+I want help to check the termination penalties,OTHER
+No problem at all.,APPROVAL
+problems with canceling purchase {{Order Number}},TASK
+"Got it, I'm on it.",APPROVAL
+"Got it, I'm on it.",APPROVAL
+Could we delay this?,DELAY
+how could I see the cancellation fee?,OTHER
+"Alright, that works.",APPROVAL
+"Alright, that works.",APPROVAL
+I do not know how I can check the cancellation charges,OTHER
+I'm going to need to postpone this.,DELAY
+I want assistance canceling purchase {{Order Number}},TASK
+i want help to cancel order {{Order Number}},TASK
+I want help cancelling purchase {{Order Number}},TASK
+Could we delay this?,DELAY
+Can we reschedule the timeline?,DELAY
+i dont know how to cncel purchase {{Order Number}},TASK
+Can we reschedule the timeline?,DELAY
+I don't know what I have to do to check the withdrawal fees,OTHER
+I have problems with cancelling purchase {{Order Number}},TASK
+where can I see the early termination fees?,OTHER
+have a question about cancelling order {{Order Number}},TASK
+I'll do that immediately.,APPROVAL
+Can we reschedule the timeline?,DELAY
+I'll take care of it.,APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+can uhelp me canceling order {{Order Number}},TASK
+I will get that handled right away.,APPROVAL
+where can i check the cancellation penalty,OTHER
+i want help to cancel order {{Order Number}},TASK
+I am trying to cancel order {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+"Okay, I can do that.",APPROVAL
+I need more time for this. How about next week?,DELAY
+I need more time for this. How about next week?,DELAY
+problem witth cancelling order {{Order Number}},TASK
+"Got it, I'm on it.",APPROVAL
+I need help canceling purchase {{Order Number}},TASK
+"Alright, that works.",APPROVAL
+I will get that handled right away.,APPROVAL
+assistance with cancelling purchase {{Order Number}},TASK
+"Sure thing, I'll review it.",APPROVAL
+"I have to see the early exit penalty, could you help me?",OTHER
+i need assistance checking the termination fee,OTHER
+I need help with canceling purchase {{Order Number}},TASK
+I'll do that immediately.,APPROVAL
+"Alright, that works.",APPROVAL
+Let's move the deadline to Friday.,DELAY
+Can we push this back a bit?,DELAY
+I don't know what to do to see the early termination fees,OTHER
+Consider it done.,APPROVAL
+I do not know what to do to check the bloody withdrawal fee,OTHER
+i cant find the cancellation penalty,OTHER
+"Okay, I can do that.",APPROVAL
+I need assistance to see the cancellation  penalty,OTHER
+can uhelp me to cancel purchase {{Order Number}},TASK
+Yeah absolutely.,APPROVAL
+"Yep, consider it submitted.",APPROVAL
+Consider it done.,APPROVAL
+cance order {{Order Number}},TASK
+i want help canceling order {{Order Number}},TASK
+I don'tt know what I need to do to see the early exit fees,OTHER
+Could we delay this?,DELAY
+I'm going to need to postpone this.,DELAY
+where can I check the bloody cancellation penalties?,OTHER
+I can't get to this right now.,DELAY
+"Sure thing, I'll review it.",APPROVAL
+"Yep, consider it submitted.",APPROVAL
+i dont want purchase {{Order Number}},TASK
+I'm going to need to postpone this.,DELAY
+Let's delay this until tomorrow.,DELAY
+I need to check the termination charge,OTHER
+help me checking the withdrawal fees,OTHER
+I can't get to this right now.,DELAY
+I need to check the early terfmination fee,OTHER
+problems with canceling purchase {{Order Number}},TASK
+I'll do that immediately.,APPROVAL
+Could we delay this?,DELAY
+Can we push this back a bit?,DELAY
+I can't get to this right now.,DELAY
+i bought something i wanna cancel order {{Order Number}},TASK
+I need assistance with canceling order {{Order Number}},TASK
+Consider it done.,APPROVAL
+I will get that handled right away.,APPROVAL
+can ya help me cancel purchase {{Order Number}},TASK
+I need help to cancel purchase370795561790,TASK
+No problem at all.,APPROVAL
+Let's delay this until tomorrow.,DELAY
+Can we push this back a bit?,DELAY
+need help with cancelling purchase {{Order Number}},TASK
+where to check the cancellation charge?,OTHER
+Can we reschedule the timeline?,DELAY
+"Yep, consider it submitted.",APPROVAL
+No problem at all.,APPROVAL
+I'm going to need to postpone this.,DELAY
+help seeing the termination penalty,OTHER
+Could we delay this?,DELAY
+i need assistance with canceling purchase {{Order Number}},TASK
+i can no longer arford purchase {{Order Number}},TASK
+where can I check the cancellation penalties?,OTHER
+assistance canceling purchase {{Order Number}},TASK
+i have to cancel purchase {{Order Number}},TASK
+I need more time for this. How about next week?,DELAY
+"Sure thing, I'll review it.",APPROVAL
+I need help with canceling purchase {{Order Number}},TASK
+where do i see the early termination fees,OTHER
+Yeah absolutely.,APPROVAL
+where can I cancel purchase {{Order Number}}?,TASK
+"I want to see the withdrawal charge, I need help",OTHER
+i try to see the early exit penalty,OTHER
+I want help to cancel order {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+I will get that handled right away.,APPROVAL
+help cnceling order {{Order Number}},TASK
+No problem at all.,APPROVAL
+i can no longer pay for order {{Order Number}},TASK
+I need help to see the termination fees,OTHER
+help em checking the withdrawal fees,OTHER
+how to see the termination penalty,OTHER
+can you help me see the early exit penalties?,OTHER
+"Got it, I'm on it.",APPROVAL
+help me see the damn early exit fee,OTHER
+I want assistance to cancel order {{Order Number}},TASK
+I want assistance to see the early exit penalty,OTHER
+I'll do that immediately.,APPROVAL
+I can no longer pay for order {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+I have to see the withdrawal fees,OTHER
+can you help me to cancel purchase {{Order Number}}?,TASK
+need help with canceling order {{Order Number}},TASK
+"Yep, consider it submitted.",APPROVAL
+I dp not know how to cancel order {{Order Number}},TASK
+I don't know what I need to do to check the early exit fee,OTHER
+"I need to check the termination charge, can you help me?",OTHER
+I'll do that immediately.,APPROVAL
+can you help me to cancel purchase {{Order Number}}?,TASK
+I want assistance canceling order {{Order Number}},TASK
+i cannot findthe termination penalty,OTHER
+help me cancelling purchase {{Order Number}},TASK
+Yeah absolutely.,APPROVAL
+I don't know how to check the cancellation penalty,OTHER
+I can't get to this right now.,DELAY
+could I check the withdrawal charge?,OTHER
+"Sure thing, I'll review it.",APPROVAL
+how do i see the early exit charges,OTHER
+need assistance seeing the withdrawal penalty,OTHER
+I'm going to need to postpone this.,DELAY
+Yeah absolutely.,APPROVAL
+I'll do that immediately.,APPROVAL
+what do I need to do to cancel purchase {{Order Number}}?,TASK
+help with cancelling purchase {{Order Number}},TASK
+I'm going to need to postpone this.,DELAY
+"I can't find the cancellation fees, will you help me?",OTHER
+Let's move the deadline to Friday.,DELAY
+Could we delay this?,DELAY
+want help to see the cancellation fees,OTHER
+No problem at all.,APPROVAL
+Could we delay this?,DELAY
+"Got it, I'm on it.",APPROVAL
+what do I need to do to cancel purchase {{Order Number}}?,TASK
+I can't get to this right now.,DELAY
+Consider it done.,APPROVAL
+I don't know how I can camcel purchase {{Order Number}},TASK
+I'll do that immediately.,APPROVAL
+No problem at all.,APPROVAL
+"I have to check the early exit charge, how can I do it?",OTHER
+Consider it done.,APPROVAL
+what do i have to do to see the cancellation penalty,OTHER
+Let's delay this until tomorrow.,DELAY
+I need more time for this. How about next week?,DELAY
+I can't get to this right now.,DELAY
+need help canceling purchase {{Order Number}},TASK
+i need help checking the termination fee,OTHER
+I'll take care of it.,APPROVAL
+how can I cancel order {{Order Number}}?,TASK
+Let's move the deadline to Friday.,DELAY
+I need more time for this. How about next week?,DELAY
+how to cancel order {{Order Number}},TASK
+I do not know how I can cancel purchase {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+I have got to see the early exit penalpties,OTHER
+problem with cancelig order {{Order Number}},TASK
+want assistance cancelling order {{Order Number}},TASK
+can ya help me to cancel order {{Order Number}},TASK
+I'm going to need to postpone this.,DELAY
+I can't get to this right now.,DELAY
+can you help me cancelling order {{Order Number}}?,TASK
+Can we push this back a bit?,DELAY
+can I see the bloody withdrawal penalties?,OTHER
+i have problems with canceling order {{Order Number}},TASK
+I need help to see the cancellation charges,OTHER
+"Alright, that works.",APPROVAL
+I'm going to need to postpone this.,DELAY
+assistance seeing the early termination charges,OTHER
+I can't get to this right now.,DELAY
+Yeah absolutely.,APPROVAL
+"Alright, that works.",APPROVAL
+"Sure thing, I'll review it.",APPROVAL
+Can we push this back a bit?,DELAY
+Let's delay this until tomorrow.,DELAY
+Could we delay this?,DELAY
+i cannot find the withdrawal penalties,OTHER
+Let's delay this until tomorrow.,DELAY
+i try to cancel order {{Order Number}},TASK
+"Got it, I'm on it.",APPROVAL
+is it possible to cancel order {{Order Number}}?,TASK
+want assistance to cancel order {{Order Number}},TASK
+"Alright, that works.",APPROVAL
+"I bought some articles, help me to cancel order {{Order Number}}",TASK
+I need help with canceling order {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+problem with canceling purchase {{Order Number}},TASK
+I need help seeing the early termination fees,OTHER
+Could we delay this?,DELAY
+i bought some damn item help to cancep order {{Order Number}},TASK
+see early termination charges,OTHER
+"I cannot find the termination penalty, can I get some help?",OTHER
+"Yep, consider it submitted.",APPROVAL
+Yeah absolutely.,APPROVAL
+help checking the early termination penalty,OTHER
+I can't get to this right now.,DELAY
+I need more time for this. How about next week?,DELAY
+I want helo to check the cancellation fee,OTHER
+how to see the early termination  fees?,OTHER
+check the early termination charges,OTHER
+I need help seeing the early termination fee,OTHER
+I want help to cancel purchase {{Order Number}},TASK
+I'm going to need to postpone this.,DELAY
+I can't get to this right now.,DELAY
+Can we push this back a bit?,DELAY
+i want assistance cancelling order {{Order Number}},TASK
+Can we reschedule the timeline?,DELAY
+Yeah absolutely.,APPROVAL
+help me cancelling purchase {{Order Number}},TASK
+I'll take care of it.,APPROVAL
+Can we push this back a bit?,DELAY
+Could we delay this?,DELAY
+Could we delay this?,DELAY
+Could we delay this?,DELAY
+I will get that handled right away.,APPROVAL
+question about canceling purchase {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+i have to check the cancellation penalty,OTHER
+i cannot find the cancellation fees,OTHER
+Consider it done.,APPROVAL
+I need help to check the early termination penalty,OTHER
+problems with cancelling purchase {{Order Number}},TASK
+Let's delay this until tomorrow.,DELAY
+where doi see the withdrawal penalties,OTHER
+where culd i cancel order {{Order Number}},TASK
+Can we reschedule the timeline?,DELAY
+"I have to check the termination fee, how can I do it?",OTHER
+I can't get to this right now.,DELAY
+Can we reschedule the timeline?,DELAY
+"Okay, I can do that.",APPROVAL
+"I have to check the early exit fee, I need assistance",OTHER
+help me canceling purchase {{Order Number}},TASK
+need assistance cancelling order {{Order Number}},TASK
+how to see the cancellation penalty?,OTHER
+Can we push this back a bit?,DELAY
+I need help to cancel order {{Order Number}},TASK
+is it possible to chcek the termination charges?,OTHER
+"Sure thing, I'll review it.",APPROVAL
+Can we push this back a bit?,DELAY
+I do not know what to do to see the early exit charge,OTHER
+"Got it, I'm on it.",APPROVAL
+Consider it done.,APPROVAL
+Let's delay this until tomorrow.,DELAY
+assistance cancelling purchase {{Order Number}},TASK
+I don't know how I can check the early termination fees,OTHER
+Let's delay this until tomorrow.,DELAY
+Let's delay this until tomorrow.,DELAY
+i dont want purchase {{Order Number}} could i cancel it,TASK
+"Got it, I'm on it.",APPROVAL
+Can we reschedule the timeline?,DELAY
+I need more time for this. How about next week?,DELAY
+I don't know how to cancel purchase {{Order Number}},TASK
+help  me canceling purchase {{Order Number}},TASK
+help with canceling purchase {{Order Number}},TASK
+Can we reschedule the timeline?,DELAY
+I want help to check the early termination fees,OTHER
+Could we delay this?,DELAY
+Can we reschedule the timeline?,DELAY
+show withdrawal fees,OTHER
+what are the fees for canceling the contract?,OTHER
+I'm going to need to postpone this.,DELAY
+what are the cancelation fees?,OTHER
+how doI see the early termination penalty?,OTHER
+Let's delay this until tomorrow.,DELAY
+"Sure thing, I'll review it.",APPROVAL
+I'll do that immediately.,APPROVAL
+Let's delay this until tomorrow.,DELAY
+"Got it, I'm on it.",APPROVAL
+Could we delay this?,DELAY
+Let's move the deadline to Friday.,DELAY
+Let's move the deadline to Friday.,DELAY
+Consider it done.,APPROVAL
+can you show me the early termination fee?,OTHER
+help me to check the termination charges,OTHER
+i need assistance seeing the early exit charge,OTHER
+want help cancelling purchase {{Order Number}},TASK
+help  me cancelling purchase {{Order Number}},TASK
+I want help canceling purchase {{Order Number}},TASK
+"Sure thing, I'll review it.",APPROVAL
+I want assistance to cancel purchase {{Order Number}},TASK
+I'm going to need to postpone this.,DELAY
+I don't knowhow to cancel purchase {{Order Number}},TASK
+I'm going to need to postpone this.,DELAY
+Yeah absolutely.,APPROVAL
+I'm trying to se the withdrawal fees,OTHER
+help me to check the withdrawal penalties,OTHER
+Let's move the deadline to Friday.,DELAY
+Let's delay this until tomorrow.,DELAY
+"Sure thing, I'll review it.",APPROVAL
+"I cannot pay for this product, cancel order {{Order Number}}",TASK
+can you help me checking the cancellation fees?,OTHER
+I don't know what I have to do to see the withdrawal pemalty,OTHER
+No problem at all.,APPROVAL
+I have a problem with canceling purchase {{Order Number}},TASK
+"Sure thing, I'll review it.",APPROVAL
+i want assistance to cancel purchase {{Order Number}},TASK
+want assistance to see the terminatoin charges,OTHER
+where could I cancel purchase {{Order Number}}?,TASK
+I don't know how to cancel purchase {{Order Number}},TASK
+Could we delay this?,DELAY
+cancelling order {{Order Number}},TASK
+I don't want order {{Order Number}},TASK
+Let's delay this until tomorrow.,DELAY
+hoe can i check the withdrawal penalties,OTHER
+I have  got to see the termination charges,OTHER
+need help to check the termination fee,OTHER
+is it possible to cancel purchase {{Order Number}} ?,TASK
+what do I have to do to see the early exit fee?,OTHER
+I need more time for this. How about next week?,DELAY
+Can we push this back a bit?,DELAY
+"Okay, I can do that.",APPROVAL
+i dont want order {{Order Number}} could i cancel it,TASK
+i dont know how i can check the termination penalties,OTHER
+No problem at all.,APPROVAL
+I can't find anything about the cancellation charge,OTHER
+can i check the termination fee,OTHER
+I need help cancelling order {{Order Number}},TASK
+i dont khow how to cancel order {{Order Number}},TASK
+Let's delay this until tomorrow.,DELAY
+I do not know what I need to do to see the early exit charge,OTHER
+can uhelp me to see te early exit charges,OTHER
+"I can't afford order {{Order Number}}, could I cancel it?",TASK
+I can't get to this right now.,DELAY
+assistance to see the termination charge,OTHER
+Can we reschedule the timeline?,DELAY
+I want help to see the termination penalty,OTHER
+I need assistance cancelling purcjase {{Order Number}},TASK
+"Sure thing, I'll review it.",APPROVAL
+Could we delay this?,DELAY
+I can't get to this right now.,DELAY
+I will get that handled right away.,APPROVAL
+want assistance to cancel order  {{Order Number}},TASK
+I can't get to this right now.,DELAY
+"Alright, that works.",APPROVAL
+Let's delay this until tomorrow.,DELAY
+could I check the withdrawal penalty?,OTHER
+I will get that handled right away.,APPROVAL
+canmcel order {{Order Number}},TASK
+how do I see the withdrawal charge?,OTHER
+Can we push this back a bit?,DELAY
+I will get that handled right away.,APPROVAL
+show me the withdrawal penalties,OTHER
+I wanmt assistance checking the cancellation penalty,OTHER
+Let's delay this until tomorrow.,DELAY
+I need more time for this. How about next week?,DELAY
+Can we reschedule the timeline?,DELAY
+"Okay, I can do that.",APPROVAL
+i dont know how i can check the early termination charges,OTHER
+I need more time for this. How about next week?,DELAY
+Can we push this back a bit?,DELAY
+can you help me to cancel order {{Order Number}} ?,TASK
+Let's move the deadline to Friday.,DELAY
+i do not know how i can see the early exit charges,OTHER
+termination fee,OTHER
+Consider it done.,APPROVAL
+Let's delay this until tomorrow.,DELAY
+Yeah absolutely.,APPROVAL
+I can't get to this right now.,DELAY
+is it possible to see the early exit fees?,OTHER
+can uhelp me to check the termination chareg,OTHER
+help me seeing the termination fees,OTHER
+I need to check the withdrawal charges,OTHER
+"Okay, I can do that.",APPROVAL
+Could we delay this?,DELAY
+I tryh to check the termination fees,OTHER
+problems with canceling purchase {{Order Number}},TASK
+can you help me cancel purchase {{Order Number}}?,TASK
+I need assistance to cancel purchase {{Order Number}},TASK
+I need help to see the early exit penalties,OTHER
+I czn't find the early termination penalties,OTHER
+"I want to check the withdrawal charges, how to do it?",OTHER
+I can't afford purchase {{Order Number}},TASK
+"Sure thing, I'll review it.",APPROVAL
+Can we reschedule the timeline?,DELAY
+i do not know how i can cancel order {{Order Number}},TASK
+Could we delay this?,DELAY
+I do not know how to cancel purchase {{Order Number}},TASK
+I'll do that immediately.,APPROVAL
+what do I have to do to cancel order {{Order Number}}?,TASK
+I'm going to need to postpone this.,DELAY
+I can't get to this right now.,DELAY
+I have a question about canceling purchase {{Order Number}},TASK
+I'm going to need to postpone this.,DELAY
+I will get that handled right away.,APPROVAL
+how can I check the withdrawal charges?,OTHER
+I need help to see the cancellation fee,OTHER
+can ushow me the withdrawal penalties,OTHER
+"I would like to cancel purchase {{Order Number}}, I need help",TASK
+I need help with canceling purchase {{Order Number}},TASK
+I need more time for this. How about next week?,DELAY
+cancelling purchase {{Order Number}},TASK
+where do I seed the early exit charge?,OTHER
+I can't get to this right now.,DELAY
+wanna see the fucking withdrawal charges how can i do it,OTHER
+"Got it, I'm on it.",APPROVAL
+I can't get to this right now.,DELAY
+I will get that handled right away.,APPROVAL
+could you help me to see the withdrawal charges?,OTHER
+i cannot pay for my last item cancel order {{Order Number}},TASK
+I need assistance with canceling purchase {{Order Number}},TASK
+Yeah absolutely.,APPROVAL
+help me to check the early exit charge,OTHER
+question about cancelling purchase {{Order Number}},TASK
+"Yep, consider it submitted.",APPROVAL
+I'll take care of it.,APPROVAL
+"I have bought some items, cancel order {{Order Number}}",TASK
+"Sure thing, I'll review it.",APPROVAL
+Let's move the deadline to Friday.,DELAY
+Let's move the deadline to Friday.,DELAY
+could ya help me to check the termination fee,OTHER
+seeing termination charge,OTHER
+I need help checking the early exit fee,OTHER
+"Alright, that works.",APPROVAL
+Let's delay this until tomorrow.,DELAY
+No problem at all.,APPROVAL
+i cannot pay for puchase {{Order Number}} how could i cancel it,TASK
+"I cannot find the early termination fee, I need help",OTHER
+"Sure thing, I'll review it.",APPROVAL
+canceling order {{Order Number}},TASK
+I will get that handled right away.,APPROVAL
+Consider it done.,APPROVAL
+how could i check the cancellation ccharges,OTHER
+I need more time for this. How about next week?,DELAY
+"Got it, I'm on it.",APPROVAL
+where to cancel purchase {{Order Number}}?,TASK
+I cannot find the early termination charge,OTHER
+I want assistance seeing the withdrawal penalty,OTHER
+Consider it done.,APPROVAL
+I need assistance checkng the early exit penalties,OTHER
+I need more time for this. How about next week?,DELAY
+"Sure thing, I'll review it.",APPROVAL
+need help with canceling purchase {{Order Number}},TASK
+I don't know what to do to check the termination fee,OTHER
+Consider it done.,APPROVAL
+Let's delay this until tomorrow.,DELAY
+show early exit penalty,OTHER
+Yeah absolutely.,APPROVAL
+where can i see the early termination fees,OTHER
+I am tring to see the early exit penalty,OTHER
+I need assistance seeing the early exit fee,OTHER
+I'm going to need to postpone this.,DELAY
+Could we delay this?,DELAY
+Let's move the deadline to Friday.,DELAY
+I'm going to need to postpone this.,DELAY
+help to see the early termination charge,OTHER
+I'll take care of it.,APPROVAL
+"I cannot pay for the last purchase I have made, cancel it",TASK
+I am trying to see the cancellation fee,OTHER
+I need more time for this. How about next week?,DELAY
+I want help canceling purchase {{Order Number}},TASK
+i need help to cancel purchase {{Order Number}},TASK
+I want help to see the withdrawal penalty,OTHER
+Can we push this back a bit?,DELAY
+I want help cancellkng purchase {{Order Number}},TASK
+"I bought some items, help canceling order {{Order Number}}",TASK
+I do not know what to do to check the early exit fee,OTHER
+I cannot afford order {{Order Number}},TASK
+where do i see the cancellation penalties,OTHER
+what is the early termination fee,OTHER
+Can we reschedule the timeline?,DELAY
+I'm going to need to postpone this.,DELAY
+Yeah absolutely.,APPROVAL
+No problem at all.,APPROVAL
+i dont know what i have to do to see the termination charges,OTHER
+need help with canceling order {{Order Number}},TASK
+I need assistance canceling order {{Order Number}},TASK
+No problem at all.,APPROVAL
+No problem at all.,APPROVAL
+"Yep, consider it submitted.",APPROVAL
+No problem at all.,APPROVAL
+I need to check the early termination fee,OTHER
+Yeah absolutely.,APPROVAL
+Yeah absolutely.,APPROVAL
+assistance seeing the early exit charges,OTHER
+i want help to cancel purchase {{Order Number}},TASK
+Can we reschedule the timeline?,DELAY
+I'll take care of it.,APPROVAL
+help me checking the cancellation charge,OTHER
+"Got it, I'm on it.",APPROVAL
+I can't get to this right now.,DELAY
+Can we reschedule the timeline?,DELAY
+I can't get to this right now.,DELAY
+what are the withdrawal fees?,OTHER
+I don't know what to do to cancel order {{Order Number}},TASK
+I'll take care of it.,APPROVAL
+I can't get to this right now.,DELAY
+help me to check the withdrawal charges,OTHER
+I will get that handled right away.,APPROVAL
+can you help me canceling order {{Order Number}}?,TASK
+I can't pay for purchase {{Order Number}},TASK
+have a problem with cancelling purchase {{Order Number}},TASK
+I need more time for this. How about next week?,DELAY
+I need more time for this. How about next week?,DELAY
+I'm going to need to postpone this.,DELAY
+I'll take care of it.,APPROVAL
+I'll do that immediately.,APPROVAL
+Can we reschedule the timeline?,DELAY
+help me cancel purchase {{Order Number}},TASK
+i dont know how i can see the termination penalties,OTHER
+i have got to check the damn withdrawal penalty,OTHER
+Let's move the deadline to Friday.,DELAY
+want help seeing the withdrawal charge,OTHER
+"I have to see the early termination charge, can you help me?",OTHER
+where do i check the withdrawal fees,OTHER
+I want assistance seeing the early termination fees,OTHER
+I have a problem with cancelling purchase {{Order Number}},TASK
+"Sure thing, I'll review it.",APPROVAL
+Can we reschedule the timeline?,DELAY
+No problem at all.,APPROVAL
+I can't get to this right now.,DELAY
+Can we reschedule the timeline?,DELAY
+I need help checking the early termination penalties,OTHER
+I need help with canxeling purchase {{Order Number}},TASK
+wannasee the cancellation penalties can uhelp me,OTHER
+I'll do that immediately.,APPROVAL
+assistance cancelling purchase {{Order Number}},TASK
+I'll take care of it.,APPROVAL
+I'm going to need to postpone this.,DELAY
+assistance to see the withdrawal fees,OTHER
+"Got it, I'm on it.",APPROVAL
+I'm going to need to postpone this.,DELAY
+i need help to cancel purchase {{Order Number}},TASK
+I want help cancelling purchase {{Order Number}},TASK
+i want help cancelling purchase {{Order Number}},TASK
+"I want to see the cancellation fees, I need assistance",OTHER
+I need to cyeck the withdrawal fee,OTHER
+I want assistance canceling purchase {{Order Number}},TASK
+"I want to check the early exit fees, can you help me?",OTHER
+"Okay, I can do that.",APPROVAL
+i need assistance cancelling purchase {{Order Number}},TASK
+I need help checking th cancellation fees,OTHER
+can you help me cancel order {{Order Number}}?,TASK
+I'm going to need to postpone this.,DELAY
+Can we reschedule the timeline?,DELAY
+"Yep, consider it submitted.",APPROVAL
+Let's delay this until tomorrow.,DELAY
+Let's delay this until tomorrow.,DELAY
+Let's delay this until tomorrow.,DELAY
+what do I need to do to check the withdrawal fees?,OTHER
+I'll do that immediately.,APPROVAL
+Can we reschedule the timeline?,DELAY
+is it possible to check the withdrawal charges,OTHER
+I'm going to need to postpone this.,DELAY
+Could we delay this?,DELAY
+Can we push this back a bit?,DELAY
+can you help me sdeing the early exit penalties?,OTHER
+Consider it done.,APPROVAL
+Could we delay this?,DELAY
+question about canceling purchase {{Order Number}},TASK
+Can we reschedule the timeline?,DELAY
+problems with cancelling purchase {{Order Number}},TASK
+how do I see the withdrawal charges?,OTHER
+"I can no longer afford order {{Order Number}}, help me cancel it",TASK
+No problem at all.,APPROVAL
+Could we delay this?,DELAY
+how can I see the early exit penalies?,OTHER
+i need assistance to cancel order {{Order Number}},TASK
+what do i need to do to cancel order {{Order Number}},TASK
+"Okay, I can do that.",APPROVAL
+"I need to see the termination penalty, how can I do it?",OTHER
+I can't get to this right now.,DELAY
+No problem at all.,APPROVAL
+Could we delay this?,DELAY
+I'm going to need to postpone this.,DELAY
+"Got it, I'm on it.",APPROVAL
+No problem at all.,APPROVAL
+"Got it, I'm on it.",APPROVAL
+help canceling purchase {{Order Number}},TASK
+help me seeing the early termination penalties,OTHER
+Can we push this back a bit?,DELAY
+i have a problem with cancelling order {{Order Number}},TASK
+I want help checking the early termination fee,OTHER
+question about cancelling purchase {{Order Number}},TASK
+I cannot find the early exit charge,OTHER
+I need more time for this. How about next week?,DELAY
+canmcel order {{Order Number}},TASK
+i have to see the early termination penalties how to doo it,OTHER
+"I purchased some items, cancel order {{Order Number}}",TASK
+Could we delay this?,DELAY
+Let's delay this until tomorrow.,DELAY
+need to check the withdrawal charge,OTHER
+I'll take care of it.,APPROVAL
+cancellation penalty,OTHER
+help me seeing the early exit fee,OTHER
+I can't get to this right now.,DELAY
+Let's move the deadline to Friday.,DELAY
+i do not know how to cancel purchasw {{Order Number}},TASK
+Yeah absolutely.,APPROVAL
+I want to see the cancellation penalty,OTHER
+"Got it, I'm on it.",APPROVAL
+I'll take care of it.,APPROVAL
+i want assistance checking the termination penalties,OTHER
+I'll do that immediately.,APPROVAL
+Can we push this back a bit?,DELAY
+I'll do that immediately.,APPROVAL
+I'll take care of it.,APPROVAL
+"I can't afford this product, cancel order {{Order Number}}",TASK
+Can we reschedule the timeline?,DELAY
+I want assistance seeing the withdrawal fee,OTHER
+I do not know what to do to check the termination fees,OTHER
+I can't get to this right now.,DELAY
+cancel purchase {{Order Number}},TASK
+i do not nkow how to see the early termination penalty,OTHER
+need help with canceling purchase {{Order Number}},TASK
+cfan i check the cancellation fees,OTHER
+i want help to see the early termination charges,OTHER
+I want to see the cancellation fees,OTHER
+"Alright, that works.",APPROVAL
+I'll do that immediately.,APPROVAL
+Could we delay this?,DELAY
+No problem at all.,APPROVAL
+need help with canceling order {{Order Number}},TASK
+"Okay, I can do that.",APPROVAL
+"Alright, that works.",APPROVAL
+Let's delay this until tomorrow.,DELAY
+how could I check the early termination fees?,OTHER
+show withdrawal penalty,OTHER
+"Yep, consider it submitted.",APPROVAL
+I'll do that immediately.,APPROVAL
+I need assistance cancelling purchase {{Order Number}},TASK
+I cannot find anything about the early exit charges,OTHER
+I want help seeing the withdrawal charges,OTHER
+Can we push this back a bit?,DELAY
+Can we reschedule the timeline?,DELAY
+I can't afford order {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+assistance checking the fucking early exit penalties,OTHER
+I'm going to need to postpone this.,DELAY
+help me checking the withdrawal fee,OTHER
+want assistance canceling order {{Order Number}},TASK
+"I can't find the early termination penalties, help me",OTHER
+i have problems with cancelling purchase {{Order Number}},TASK
+help me cancel purchase {{Order Number}},TASK
+I have to cancel order {{Order Number}},TASK
+i purchased something how to cancel order {{Order Number}},TASK
+I can't get to this right now.,DELAY
+I don't know what I have to do to see the early exit fee,OTHER
+where to see hte termination penalties,OTHER
+Can we push this back a bit?,DELAY
+Let's delay this until tomorrow.,DELAY
+question about canceling purchase {{Order Number}},TASK
+I need help with cancelling purchase {{Order Number}},TASK
+Yeah absolutely.,APPROVAL
+how could I see the early termination penalty?,OTHER
+I want assistance to cancel purchase {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+i cant afford order {{Order Number}},TASK
+I'm going to need to postpone this.,DELAY
+"I bought the same item twice, cancel order {{Order Number}}",TASK
+i dont know what to do to cancel purchase {{Order Number}},TASK
+I need help to cancel purchase {{Order Number}},TASK
+"Yep, consider it submitted.",APPROVAL
+I have got to see the cancellation charge,OTHER
+i do not know what i have to do to see the early exit fees,OTHER
+Yeah absolutely.,APPROVAL
+I don't know how I could see the cancellation penalties,OTHER
+I have to see the early termination charge,OTHER
+Can we reschedule the timeline?,DELAY
+Can we push this back a bit?,DELAY
+I want help canceling order {{Order Number}},TASK
+Could we delay this?,DELAY
+I need to check the cancellation charge,OTHER
+I need more time for this. How about next week?,DELAY
+No problem at all.,APPROVAL
+Can we reschedule the timeline?,DELAY
+I'll do that immediately.,APPROVAL
+Could we delay this?,DELAY
+"Okay, I can do that.",APPROVAL
+I dp not know how to cancel order {{Order Number}},TASK
+Can we reschedule the timeline?,DELAY
+Can we push this back a bit?,DELAY
+I will get that handled right away.,APPROVAL
+can you help me checking the early exit charges?,OTHER
+assistance checkingthe termination fees,OTHER
+I need more time for this. How about next week?,DELAY
+problem with cancelling order {{Order Number}},TASK
+I don't want purchase {{Order Number}},TASK
+"Alright, that works.",APPROVAL
+what do i need to do to see the early terminaion charges,OTHER
+I want help cancellkng purchase {{Order Number}},TASK
+"I have to check the fucking withdrawal charges, I need help",OTHER
+"I have got to cancel purchase {{Order Number}}, help me",TASK
+what do i need to do to check the cancellation charges,OTHER
+cancel purchase  {{Order Number}},TASK
+Can we reschedule the timeline?,DELAY
+"Yep, consider it submitted.",APPROVAL
+Let's delay this until tomorrow.,DELAY
+what do i need to do to cancel order {{Order Number}},TASK
+Consider it done.,APPROVAL
+Consider it done.,APPROVAL
+i need assistance to cancel purchase {{Order Number}},TASK
+I will get that handled right away.,APPROVAL
+I want help to check the cancellation penalty,OTHER
+"Alright, that works.",APPROVAL
+No problem at all.,APPROVAL
+"I cannot afford this order, cancel purchase {{Order Number}}",TASK
+I will get that handled right away.,APPROVAL
+Let's delay this until tomorrow.,DELAY
+Let's delay this until tomorrow.,DELAY
+"Sure thing, I'll review it.",APPROVAL
+can ya help me check the early termination penalty,OTHER
+cancel purchase732201349959,TASK
+I'm going to need to postpone this.,DELAY
+I'm going to need to postpone this.,DELAY
+Consider it done.,APPROVAL
+"Got it, I'm on it.",APPROVAL
+Let's delay this until tomorrow.,DELAY
+help me cancelling purchase {{Order Number}},TASK
+need help with cancelling order {{Order Number}},TASK
+Let's delay this until tomorrow.,DELAY
+need help with cancelliing order {{Order Number}},TASK
+i cannot find the early exit fee,OTHER
+problem with cancelling purchase {{Order Number}},TASK
+i dont want this artilce cancel order {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+Can we reschedule the timeline?,DELAY
+want assistance canceling purchase {{Order Number}},TASK
+Can we reschedule the timeline?,DELAY
+I will get that handled right away.,APPROVAL
+assistance to see the goddamn termination penalty,OTHER
+I have got to see the early exit fee,OTHER
+need assistance cancelling order {{Order Number}},TASK
+"Yep, consider it submitted.",APPROVAL
+Let's move the deadline to Friday.,DELAY
+can you help me seeing the cancellation charge?,OTHER
+i dont know how to see the termination charge,OTHER
+help me check the early termination penalty,OTHER
+need help with canceling purchase {{Order Number}},TASK
+I'll take care of it.,APPROVAL
+I need assistance seeing the early termination penalties,OTHER
+I'll take care of it.,APPROVAL
+I'm rtying to cancel order {{Order Number}},TASK
+want assistance seeing the cancellation penalty,OTHER
+I'll take care of it.,APPROVAL
+"I don't want this article, cancel order {{Order Number}}",TASK
+I can't get to this right now.,DELAY
+Can we reschedule the timeline?,DELAY
+I can't get to this right now.,DELAY
+"Alright, that works.",APPROVAL
+assistance with canceling purchase {{Order Number}},TASK
+I need assistance cancelling order {{Order Number}},TASK
+I can no longer afford purchase {{Order Number}},TASK
+Can we reschedule the timeline?,DELAY
+"Okay, I can do that.",APPROVAL
+I'll take care of it.,APPROVAL
+"Okay, I can do that.",APPROVAL
+No problem at all.,APPROVAL
+"I have got to check the withdrawal charges, help me",OTHER
+I do not know how to see the termination fee,OTHER
+I'm going to need to postpone this.,DELAY
+can ya help me checking the withrawal fee,OTHER
+Can we reschedule the timeline?,DELAY
+see cancellation charge,OTHER
+Yeah absolutely.,APPROVAL
+I can't get to this right now.,DELAY
+needc help checking the withdrawal fees,OTHER
+i cannot find anything about the early termination charges,OTHER
+assistance canceling purchase {{Order Number}},TASK
+i do not know what to do to cancel order {{Order Number}},TASK
+Could we delay this?,DELAY
+camceling order {{Order Number}},TASK
+Let's move the deadline to Friday.,DELAY
+I can't get to this right now.,DELAY
+I'll take care of it.,APPROVAL
+I can't get to this right now.,DELAY
+No problem at all.,APPROVAL
+I have got to cancel purchase {{Order Number}},TASK
+i need help seeing the cancellation charge,OTHER
+I need more time for this. How about next week?,DELAY
+help me to cancel my  last goddamn purchase,TASK

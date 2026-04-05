@@ -1,0 +1,11 @@
+Rohit: Hey everyone, let's get started.
+Rohit: Vikram, can you please finish the design document by tomorrow?
+Vikram: Sure, I'll get that done.
+Ankit: Vikram, also review the backend code by Friday.
+Vikram: Okay, I'll review the backend code.
+Rohit: Ankit, you need to send the budget report to the client by end of next week.
+Ankit: Got it. I will send it.
+Rohit: Also, someone needs to set up the staging server before the demo on Thursday.
+Vikram: I can handle that. I will set up the staging server.
+Ankit: Rohit, can you check the API documentation and share it with the team tomorrow?
+Rohit: Sure, I'll check and share the API documentation.

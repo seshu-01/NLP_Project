@@ -1,0 +1,15 @@
+# Google API Secrets (DO NOT PUSH THESE)
+credentials.json
+token.json
+
+# Python Virtual Environments & Cache
+__pycache__/
+.venv/
+env/
+
+# Model Weights (These are usually too large for GitHub)
+results/
+
+# Temporary / Output files
+output.json
+output_log.txt
